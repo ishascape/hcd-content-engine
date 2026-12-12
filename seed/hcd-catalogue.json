@@ -1,0 +1,1847 @@
+{
+  "generated": "2026-12-12",
+  "method": "Live site unreachable (certificate error); data taken from Internet Archive snapshots of healthcaredirect.co dated Mar–Aug 2026, with the owner's permission. Nothing was inferred beyond the page text; every product is status needs_review.",
+  "company": {
+    "legal_name": "HealthCare Direct (K) Ltd",
+    "founded": "1996-07-04",
+    "location": "Nairobi, Kenya",
+    "address": "Unit 23/24, Alpha Center, Mombasa Road, P.O. Box 46414-00100, Nairobi, Kenya",
+    "hours": {
+      "mon_fri": "08:00–16:45",
+      "sat": "08:00–12:30"
+    },
+    "phones": {
+      "mobile": [
+        "+254 722 513 637",
+        "+254 733 570 419",
+        "+254 703 238 548"
+      ],
+      "landline": [
+        "+254 20 856 6670",
+        "+254 20 351 2808"
+      ]
+    },
+    "emails": [
+      "enquiries@hcdke.com",
+      "sales@hcdke.com",
+      "reception@hcdke.com"
+    ],
+    "website": "healthcaredirect.co",
+    "social": {
+      "facebook": "https://www.facebook.com/healthcaredirectke/",
+      "linkedin": "https://www.linkedin.com/company/healthcare-direct-kenya/",
+      "instagram": null
+    },
+    "brief_contact": {
+      "website": "healthcaredirect.co",
+      "email": "sales@hcdke.com",
+      "phone": "+254 722 513 637",
+      "location": "Nairobi, Kenya"
+    },
+    "positioning": "Specialist importer and distributor of medical disposables and personal protective equipment for East Africa; direct importer.",
+    "vision_mission_source": "https://healthcaredirect.co/",
+    "history": "Started with Superdrug (UK) bodycare products; after Superdrug closed its export department in 1997, introduced the HandCare latex examination glove brand, No-wets diapers and later Prospero adult diapers, then grew into medical disposables and PPE.",
+    "industries": [
+      "Hospitals & clinics",
+      "Hardware & construction",
+      "Retail & wholesale",
+      "Manufacturing",
+      "Dental care",
+      "Horticulture",
+      "Food industries",
+      "Fishing industries"
+    ],
+    "csr": [
+      "Wheelchair and mobility aid donations",
+      "AMARA Charitable Trust (principal contributor)",
+      "Mater Hospital Heart Run",
+      "Oserian Development Co. sanitary pads programme"
+    ],
+    "clients_shown_on_site": [
+      "AIC Kijabe Hospital",
+      "Chemserve Cleaning Services",
+      "Brookside",
+      "Premier Foods",
+      "Tradewinds Aviation Services",
+      "St John Ambulance",
+      "Simba Colt Motors",
+      "Java House",
+      "Supa Loaf"
+    ],
+    "testimonials": {
+      "count": 10,
+      "attributed": false,
+      "note": "Testimonial quotes on the About page carry no names; do not quote in marketing until attributed and permission confirmed."
+    },
+    "sources": [
+      {
+        "url": "https://healthcaredirect.co/",
+        "archived": "https://web.archive.org/web/20260815182157/https://healthcaredirect.co/",
+        "snapshot": "2026-08-15"
+      },
+      {
+        "url": "https://healthcaredirect.co/about-us/",
+        "archived": "https://web.archive.org/web/20260414020915/https://healthcaredirect.co/about-us/",
+        "snapshot": "2026-04-14"
+      },
+      {
+        "url": "https://healthcaredirect.co/contact-us/",
+        "archived": "https://web.archive.org/web/20260414021941/https://healthcaredirect.co/contact-us/",
+        "snapshot": "2026-04-14"
+      }
+    ]
+  },
+  "brand_kit": {
+    "brands": [
+      {
+        "name": "HealthCare Direct",
+        "role": "parent company",
+        "logos": [
+          {
+            "url": "https://healthcaredirect.co/wp-content/uploads/2018/11/logo.png",
+            "size": "168x59",
+            "note": "Header logo, too small for print or large graphics"
+          },
+          {
+            "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/f-logo.png",
+            "size": "1000x208",
+            "note": "Footer logo; best available raster"
+          }
+        ]
+      },
+      {
+        "name": "HandCare",
+        "role": "glove brand",
+        "logos": [],
+        "note": "No separate HandCare logo found on the site."
+      },
+      {
+        "name": "HealthCare",
+        "role": "first aid, medical disposables, rubber bands, safety gear",
+        "logos": [],
+        "note": "No separate HealthCare product-brand logo found."
+      }
+    ],
+    "colours": [
+      {
+        "name": "HCD Navy",
+        "hex": "#2C2C7E",
+        "source": "logo pixels + site heading colour",
+        "role": "primary"
+      },
+      {
+        "name": "HCD Red",
+        "hex": "#CD2122",
+        "source": "logo pixels (~#EE1C1C) + site accent; exact value to confirm",
+        "role": "accent"
+      },
+      {
+        "name": "HCD Cyan",
+        "hex": "#23BEF4",
+        "source": "logo pixels + site accent",
+        "role": "secondary"
+      },
+      {
+        "name": "Website sky blue",
+        "hex": "#00BFFF",
+        "source": "website section backgrounds",
+        "role": "web only, not in logo"
+      },
+      {
+        "name": "Website blue",
+        "hex": "#3695EB",
+        "source": "website buttons/bands",
+        "role": "web only, not in logo"
+      }
+    ],
+    "typography": {
+      "website_fonts": [
+        "Lato",
+        "Open Sans"
+      ],
+      "note": "Theme fonts, not confirmed brand fonts."
+    },
+    "note": "Colours are measured from the archived logo and stylesheet; confirm against vector logo files or brand guidelines."
+  },
+  "categories": [
+    {
+      "name": "HandCare medical disposable gloves",
+      "brand": "HandCare",
+      "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "image": "https://healthcaredirect.co/wp-content/uploads/2018/12/Dispoable-Gloves.png",
+      "products": 6
+    },
+    {
+      "name": "HandCare industrial & workman gloves",
+      "brand": "HandCare",
+      "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "image": "https://healthcaredirect.co/wp-content/uploads/2018/12/Industrial-Gloves-1.png",
+      "products": 10
+    },
+    {
+      "name": "HealthCare safety gear (shown as 'HealthCare Equipment')",
+      "brand": "HealthCare",
+      "url": "https://healthcaredirect.co/healthcare-safety-gear/",
+      "image": "https://healthcaredirect.co/wp-content/uploads/2018/12/Helmet.png",
+      "products": null,
+      "flags": [
+        {
+          "kind": "missing",
+          "note": "Page not available in any archive; no product list. Label differs between home ('Safety Gear') and products page ('Equipment')."
+        }
+      ]
+    },
+    {
+      "name": "HealthCare first aid kits",
+      "brand": "HealthCare",
+      "url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+      "image": "https://healthcaredirect.co/wp-content/uploads/2018/12/First-Aid.png",
+      "products": 3
+    },
+    {
+      "name": "Medical disposables",
+      "brand": "HealthCare",
+      "url": "https://healthcaredirect.co/medical-disposables/",
+      "image": "https://healthcaredirect.co/wp-content/uploads/2018/12/Adult-Diapers.png",
+      "products": 7
+    },
+    {
+      "name": "HealthCare rubber bands (horticulture)",
+      "brand": "HealthCare",
+      "url": "https://healthcaredirect.co/rubber-bands",
+      "image": "https://healthcaredirect.co/wp-content/uploads/2018/12/Rubber-Bands-1.png",
+      "products": null,
+      "flags": [
+        {
+          "kind": "missing",
+          "note": "Page not available in any archive; no sizes, materials or pack details. Needed for flower-farm campaigns."
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "hc-latex-exam-powdered",
+      "name": "Latex Examination Gloves – Powdered",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Medical disposable gloves",
+      "description": null,
+      "features": [
+        "Ambidextrous",
+        "Low protein",
+        "Non-sterile"
+      ],
+      "specifications": {
+        "material": "Natural rubber latex",
+        "aql": "1.5",
+        "sterile": false,
+        "powder": "Powdered",
+        "use": "Single use"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colours": [],
+      "packing": {
+        "per_box": "100 pcs",
+        "per_carton": "10 boxes"
+      },
+      "applications": [
+        "Clinical",
+        "Laboratories",
+        "Food processing",
+        "Handling",
+        "Automotive",
+        "Assembly work"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "ISO 9001:2015",
+        "CGSB"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06790.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+        "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "unverifiable",
+          "field": "certifications",
+          "note": "ISO 9001:2015 and CGSB stated with no certificate on the site; confirm and attach documents."
+        },
+        {
+          "kind": "inconsistent",
+          "field": "sizes",
+          "note": "Lists S/M/L; other exam gloves list M/L only. Confirm the size range."
+        }
+      ]
+    },
+    {
+      "id": "hc-nitrile-exam-powdered",
+      "name": "Nitrile Examination Gloves – Powdered (Blue)",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Medical disposable gloves",
+      "description": null,
+      "features": [
+        "Ambidextrous",
+        "Latex free",
+        "Improved chemical and cut resistance"
+      ],
+      "specifications": {
+        "material": "Nitrile",
+        "aql": "1.5",
+        "sterile": false,
+        "powder": "Powdered",
+        "finish": "Smooth"
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colours": [
+        "Blue"
+      ],
+      "packing": {
+        "per_box": "100 pcs",
+        "per_carton": "10 boxes"
+      },
+      "applications": [
+        "Clinical",
+        "Laboratories",
+        "Food processing",
+        "Handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "ISO 9001",
+        "EN 420",
+        "EN 455 (Medical)"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06779.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+        "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications.aql",
+          "note": "Site text reads 'AQL I .5' (typo for 1.5)."
+        },
+        {
+          "kind": "unverifiable",
+          "field": "certifications",
+          "note": "Confirm and attach certificates."
+        }
+      ]
+    },
+    {
+      "id": "hc-latex-surgical-sterile",
+      "name": "Latex Surgical Gloves – Sterile",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Surgical gloves",
+      "description": null,
+      "features": [
+        "Anatomic fit",
+        "Micro-rough surface",
+        "Single use"
+      ],
+      "specifications": {
+        "material": "Natural rubber latex",
+        "aql": "1.0",
+        "sterile": true,
+        "sterilisation": "Gamma radiation (site text: 'Gomma')",
+        "powder": "Powdered",
+        "shape": "Anatomic",
+        "surface": "Micro-rough"
+      },
+      "sizes": [],
+      "colours": [],
+      "packing": {
+        "per_box": "50 pairs",
+        "per_carton": "300 pairs"
+      },
+      "applications": [
+        "Surgical",
+        "Clinical",
+        "Laboratories",
+        "Food handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "ISO 9001",
+        "CGSB",
+        "EN 420",
+        "EN 455 (medical)"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06759-1.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+        "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "sizes",
+          "note": "No sizes listed; text says 'No Size 6', which is unclear. Surgical gloves are normally sold in half sizes (6.5–8.5)."
+        },
+        {
+          "kind": "inconsistent",
+          "field": "specifications",
+          "note": "Typos: 'Gomma Radiation', 'ISO 9OO1'."
+        },
+        {
+          "kind": "outdated",
+          "field": "specifications.powder",
+          "note": "Powdered surgical and exam gloves are banned in the US (FDA, 2017) and discouraged elsewhere; confirm positioning before promoting to hospitals."
+        }
+      ]
+    },
+    {
+      "id": "hc-latex-exam-powderfree",
+      "name": "Latex Examination Gloves – Powder-free",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Medical disposable gloves",
+      "description": null,
+      "features": [
+        "Ambidextrous",
+        "Low protein",
+        "Improved chemical and cut resistance"
+      ],
+      "specifications": {
+        "material": "Natural rubber latex",
+        "sterile": false,
+        "powder": "Powder-free",
+        "finish": "Smooth"
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colours": [],
+      "packing": {
+        "per_box": "100 pcs",
+        "per_carton": "10 boxes"
+      },
+      "applications": [
+        "Clinical",
+        "Laboratories",
+        "Food processing",
+        "Handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "ISO 9001:2015",
+        "CGSB"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06785.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+        "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "specifications.aql",
+          "note": "AQL not stated."
+        }
+      ]
+    },
+    {
+      "id": "hc-nitrile-exam-powderfree",
+      "name": "Nitrile Examination Gloves – Powder-free (Yellow)",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Medical disposable gloves",
+      "description": null,
+      "features": [
+        "Ambidextrous",
+        "Latex free",
+        "Improved chemical and cut resistance"
+      ],
+      "specifications": {
+        "material": "Nitrile",
+        "aql": "1.5",
+        "sterile": false,
+        "powder": "Powder-free (but text also says 'Powdered')",
+        "finish": "Smooth"
+      },
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colours": [
+        "Yellow"
+      ],
+      "packing": {
+        "per_box": "100 pcs",
+        "per_carton": "10 boxes"
+      },
+      "applications": [
+        "Clinical",
+        "Laboratories",
+        "Food processing",
+        "Handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "ISO 9001",
+        "EN 420",
+        "EN 455 (Medical)"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06782.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+        "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications.powder",
+          "note": "Heading says powder-free; the bullet list says 'Single Use / Powdered' (copied from the powdered version)."
+        },
+        {
+          "kind": "outdated",
+          "field": "colours",
+          "note": "Yellow nitrile exam gloves are unusual; confirm the current colour."
+        }
+      ]
+    },
+    {
+      "id": "hc-polythene-gloves",
+      "name": "Polythene (PE) Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Medical disposable gloves",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "material": "Polythene"
+      },
+      "sizes": [
+        "Free size"
+      ],
+      "colours": [
+        "Clear"
+      ],
+      "packing": {
+        "per_pack": "100 pcs (poly bag or box)",
+        "per_carton": "100 packs"
+      },
+      "applications": [
+        "Hygiene",
+        "Food handling",
+        "Light industrial",
+        "Wet handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "ISO 13485:2016"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/1-2.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+        "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-household-gloves",
+      "name": "Household Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Flock-lined",
+        "Patterned grip palm",
+        "Beaded cuff"
+      ],
+      "specifications": {
+        "weight": "Medium",
+        "lining": "Flock-lined",
+        "cuff": "Beaded",
+        "palm": "Patterned grip"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [
+        "Pink",
+        "Yellow",
+        "Blue"
+      ],
+      "packing": {
+        "per_inner": "12 pairs",
+        "per_carton": "20 dozen"
+      },
+      "applications": [
+        "Industrial",
+        "Domestic cleaning",
+        "Food processing",
+        "Handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "EN 420"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/DSC06116.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-industrial-gloves",
+      "name": "Industrial Rubber Gloves (Heavy Weight)",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Abrasion, cut and tear resistance",
+        "Grip and dexterity"
+      ],
+      "specifications": {
+        "weight": "Heavy",
+        "cuff": "Beaded",
+        "palm": "Patterned grip",
+        "variants": [
+          "110 g, 14 in, black/orange, double face",
+          "250 g, 16 in, black/orange, double face",
+          "300 g, 18 in, black/orange, double face"
+        ]
+      },
+      "sizes": [
+        "14 in (110 g)",
+        "16 in (250 g)",
+        "18 in (300 g)"
+      ],
+      "colours": [
+        "Black/Orange"
+      ],
+      "packing": {
+        "per_inner": "1 dozen"
+      },
+      "applications": [
+        "Industrial",
+        "Domestic",
+        "Chemical",
+        "Cleaning",
+        "Construction",
+        "Agricultural",
+        "Maintenance"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "EN 420"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/DSC06105.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "specifications.material",
+          "note": "Material not stated (likely natural rubber); confirm."
+        }
+      ]
+    },
+    {
+      "id": "hc-nitrile-industrial-gloves",
+      "name": "Nitrile Industrial Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Enhanced chemical protection",
+        "Enhanced abrasion resistance",
+        "Good flexibility"
+      ],
+      "specifications": {
+        "material": "Nitrile",
+        "lining": "Flock liner",
+        "grip": "Patterned"
+      },
+      "sizes": [
+        "XL"
+      ],
+      "colours": [],
+      "packing": {
+        "per_inner": "1 dozen"
+      },
+      "applications": [
+        "Food preparation",
+        "General industrial cleaning",
+        "Chemical handling"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "EN 420",
+        "EN 388",
+        "EN 3Z4 (likely EN 374)"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2018/12/Nitrile-Industrial-Glove.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "certifications",
+          "note": "'EN 3Z4' is a typo, probably EN 374 (chemical protection). Confirm."
+        }
+      ]
+    },
+    {
+      "id": "hc-pvc-gauntlet",
+      "name": "PVC Double Dip Gauntlet",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Textured palm for grip",
+        "Abrasion resistant"
+      ],
+      "specifications": {
+        "material": "Heavy-weight PVC double dip",
+        "lining": "Cotton interlock",
+        "length": "16 in"
+      },
+      "sizes": [
+        "16 in XL"
+      ],
+      "colours": [],
+      "packing": {
+        "per_inner": "1 dozen"
+      },
+      "applications": [
+        "Chemical",
+        "Processing",
+        "Refining",
+        "Public utilities"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "EN 420",
+        "EN 374",
+        "EN 388"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/1.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-rigger-leather",
+      "name": "Double Palm Rigger Gloves – Leather",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "material": "Chrome split leather palm, striped cotton back",
+        "cuff": "Safety cuff"
+      },
+      "sizes": [
+        "Standard"
+      ],
+      "colours": [],
+      "packing": {
+        "per_pack": "1 pair"
+      },
+      "applications": [
+        "General handling (dry)",
+        "Construction",
+        "Agriculture",
+        "Maintenance"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/Prod1.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications",
+          "note": "Typo 'Chrom Split Lather'."
+        },
+        {
+          "kind": "missing",
+          "field": "certifications",
+          "note": "No EN standard stated."
+        }
+      ]
+    },
+    {
+      "id": "hc-leather-14",
+      "name": "Grey/Yellow 14\" Leather Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Tough and hard-wearing",
+        "Fully lined"
+      ],
+      "specifications": {
+        "material": "Heavy-weight split leather",
+        "lining": "Fully lined",
+        "stitching": "'Kelver' (likely Kevlar) stitch",
+        "length": "14 in"
+      },
+      "sizes": [
+        "14 in"
+      ],
+      "colours": [
+        "Grey/Yellow"
+      ],
+      "packing": {
+        "per_pack": "1 pair"
+      },
+      "applications": [
+        "General handling",
+        "Construction",
+        "Agriculture",
+        "Maintenance",
+        "Welding",
+        "Hot work"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/IMG_5072-Edit.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications.stitching",
+          "note": "'Kelver' probably means Kevlar; confirm before using the word Kevlar (a trademark)."
+        },
+        {
+          "kind": "missing",
+          "field": "certifications",
+          "note": "Promoted for welding/hot work but no EN 407/EN 12477 stated."
+        }
+      ]
+    },
+    {
+      "id": "hc-leather-16-double-palm",
+      "name": "Double Palm 16\" Leather Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Tough and hard-wearing",
+        "Reinforced palm"
+      ],
+      "specifications": {
+        "material": "Heavy-weight split leather",
+        "lining": "Fully lined",
+        "stitching": "'Kelver' (likely Kevlar) stitch",
+        "palm": "Reinforced",
+        "length": "16 in"
+      },
+      "sizes": [
+        "16 in"
+      ],
+      "colours": [],
+      "packing": {
+        "per_pack": "1 pair"
+      },
+      "applications": [
+        "General handling",
+        "Construction",
+        "Agriculture",
+        "Maintenance",
+        "Welding",
+        "Hot work"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [
+        "EN 388",
+        "EN 407"
+      ],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/more-prods1.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-diamond-grip-topaz",
+      "name": "Diamond Grip Topaz Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Textured grip",
+        "Enhanced cut/tear resistance"
+      ],
+      "specifications": {
+        "material": "Polycotton with latex palm coat",
+        "wrist": "Ribbed knit"
+      },
+      "sizes": [
+        "Standard"
+      ],
+      "colours": [],
+      "packing": {
+        "per_pack": "1 pair"
+      },
+      "applications": [
+        "Baggage handling",
+        "Refuse collection",
+        "Agriculture",
+        "General handling",
+        "Construction",
+        "Maintenance",
+        "Transport"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06136.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-diamond-grip-topaz-cold",
+      "name": "Diamond Grip Topaz Gloves – Cold Room",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Textured grip",
+        "Enhanced cut/tear resistance"
+      ],
+      "specifications": {
+        "material": "Polycotton with latex palm coat",
+        "wrist": "Ribbed knit"
+      },
+      "sizes": [
+        "Standard"
+      ],
+      "colours": [],
+      "packing": {
+        "per_pack": "1 pair"
+      },
+      "applications": [
+        "Baggage handling",
+        "Refuse collection",
+        "Agriculture",
+        "General handling",
+        "Construction",
+        "Maintenance",
+        "Transport"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/DSC06127-1.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications",
+          "note": "Specs are identical to the standard Topaz glove; what makes it suitable for cold rooms (lining, thermal rating) is not stated."
+        }
+      ]
+    },
+    {
+      "id": "hc-cotton-knitted",
+      "name": "Cotton Knitted Gloves",
+      "sku": null,
+      "brand": "HandCare",
+      "category": "Gloves > Industrial & workman gloves",
+      "description": null,
+      "features": [
+        "Washable"
+      ],
+      "specifications": {
+        "material": "Cotton, seamless knit",
+        "wrist": "Ribbed knit"
+      },
+      "sizes": [
+        "Standard"
+      ],
+      "colours": [],
+      "packing": {
+        "per_inner": "1 dozen"
+      },
+      "applications": [
+        "General handling",
+        "Food processing"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/more-prods2.png",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "source": {
+        "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-firstaid-personal",
+      "name": "First Aid Kit – Personal Use",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "First aid kits",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "case": "Hard plastic",
+        "items": 22
+      },
+      "sizes": [],
+      "colours": [],
+      "packing": {},
+      "applications": [
+        "Home",
+        "Schools",
+        "Offices"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06773.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+      "source": {
+        "url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+        "archived": "https://web.archive.org/web/20260815191851/https://healthcaredirect.co/healthcare-first-aid-kits/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "contents",
+          "note": "Contents list (the 22 items) not published."
+        }
+      ]
+    },
+    {
+      "id": "hc-firstaid-general",
+      "name": "First Aid Kit – General Purpose",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "First aid kits",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "case": "Plastic with handle",
+        "capacity": "Up to 10 persons",
+        "items": 25
+      },
+      "sizes": [],
+      "colours": [],
+      "packing": {},
+      "applications": [
+        "Home",
+        "PSV vehicles",
+        "Offices",
+        "Industries"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06778.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+      "source": {
+        "url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+        "archived": "https://web.archive.org/web/20260815191851/https://healthcaredirect.co/healthcare-first-aid-kits/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "unverifiable",
+          "field": "applications",
+          "note": "'PSV Compliant' is a regulatory claim; confirm against current NTSA requirements before using."
+        }
+      ]
+    },
+    {
+      "id": "hc-firstaid-industrial",
+      "name": "First Aid Kit – Industrial Unit",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "First aid kits",
+      "description": null,
+      "features": [
+        "Durable finish",
+        "Wall mountable"
+      ],
+      "specifications": {
+        "case": "Pressed metal cabinet, wall-mountable",
+        "capacity": "Up to 50 persons",
+        "items": 25
+      },
+      "sizes": [],
+      "colours": [],
+      "packing": {},
+      "applications": [
+        "First aid rooms",
+        "Industries"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06807.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+      "source": {
+        "url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+        "archived": "https://web.archive.org/web/20260815191851/https://healthcaredirect.co/healthcare-first-aid-kits/",
+        "snapshot": "2026-08-15"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications.items",
+          "note": "Same 25-item count as the 10-person kit but rated for 50 persons; confirm contents."
+        }
+      ]
+    },
+    {
+      "id": "hc-adult-diapers",
+      "name": "Adult Diapers",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [
+        "Tailored fit",
+        "Disposable"
+      ],
+      "specifications": {
+        "core": "Ultra high absorbent"
+      },
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "colours": [],
+      "packing": {},
+      "applications": [
+        "Incontinence care"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC07041.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "packing",
+          "note": "No pack size."
+        },
+        {
+          "kind": "inconsistent",
+          "field": "brand",
+          "note": "About page says the company introduced Prospero adult diapers; current product is called HealthCare Adult Diapers. Confirm brand."
+        }
+      ]
+    },
+    {
+      "id": "hc-polythene-aprons",
+      "name": "Polythene Aprons",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "length": "Full length"
+      },
+      "sizes": [
+        "Full length"
+      ],
+      "colours": [
+        "Blue"
+      ],
+      "packing": {
+        "per_pack": "100 pcs"
+      },
+      "applications": [
+        "Hygiene",
+        "Food processing",
+        "Dispensing"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2018/12/apron.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-shoe-covers",
+      "name": "Shoe Covers",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "types": [
+          "Deluxe (woven, per site)",
+          "CPE (non-woven, per site)"
+        ],
+        "closure": "Elastic ankle"
+      },
+      "sizes": [
+        "Standard"
+      ],
+      "colours": [],
+      "packing": {
+        "per_pack": "100 pcs"
+      },
+      "applications": [
+        "Hygiene",
+        "Food processing",
+        "Industries",
+        "Clinical",
+        "Clean areas"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/04/Shoe_cover.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "inconsistent",
+          "field": "specifications.types",
+          "note": "CPE is a plastic film, not a non-woven; deluxe covers are usually non-woven (PP). Labels look swapped."
+        }
+      ]
+    },
+    {
+      "id": "hc-gauze-swabs",
+      "name": "Gauze Swabs",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [
+        "Sterile packs"
+      ],
+      "specifications": {
+        "material": "Cotton, 12 ply",
+        "size": "10 x 10 cm",
+        "mesh": "19 x 15",
+        "sterile": true
+      },
+      "sizes": [
+        "10 x 10 cm"
+      ],
+      "colours": [
+        "White"
+      ],
+      "packing": {
+        "per_box": "5 pcs x 20 packs"
+      },
+      "applications": [
+        "Cleaning and dressing wounds"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06754.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-crepe-bandage",
+      "name": "Crepe Bandage",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [
+        "Single use"
+      ],
+      "specifications": {
+        "material": "100% cotton",
+        "sterile": false
+      },
+      "sizes": [
+        "2 in (5 cm x 4.5 m)",
+        "4 in (10 cm x 4.5 m)",
+        "6 in (15 cm x 4.5 m)"
+      ],
+      "colours": [],
+      "packing": {
+        "per_carton": "80 dozen and 40 dozen (per size not stated)"
+      },
+      "applications": [],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC07036.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "applications",
+          "note": "No applications listed."
+        }
+      ]
+    },
+    {
+      "id": "hc-hair-nets",
+      "name": "Nurse / Hair Nets 21\"",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [],
+      "specifications": {
+        "size": "21 in"
+      },
+      "sizes": [
+        "21 in"
+      ],
+      "colours": [
+        "Blue",
+        "White"
+      ],
+      "packing": {
+        "per_pack": "100 pcs",
+        "per_carton": "10 packs"
+      },
+      "applications": [
+        "Hygiene",
+        "Food processing",
+        "Industries",
+        "Clinical"
+      ],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC07033.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": []
+    },
+    {
+      "id": "hc-surgical-masks",
+      "name": "Surgical Disposable Masks",
+      "sku": null,
+      "brand": "HealthCare",
+      "category": "Medical disposables",
+      "description": null,
+      "features": [
+        "Surgical pattern",
+        "Nose clip"
+      ],
+      "specifications": {
+        "type": "Ear loop",
+        "material": "3-ply spun polypropylene",
+        "nose_clip": true
+      },
+      "sizes": [
+        "Standard"
+      ],
+      "colours": [],
+      "packing": {},
+      "applications": [],
+      "target_industries": [],
+      "certifications_claimed": [],
+      "certifications_verified": [],
+      "price_kes": null,
+      "availability": null,
+      "images": [
+        {
+          "url": "https://healthcaredirect.co/wp-content/uploads/2019/03/DSC06023.jpg",
+          "role": "product_photo",
+          "match": "page_order",
+          "archived_copy": false
+        }
+      ],
+      "product_url": "https://healthcaredirect.co/medical-disposables/",
+      "source": {
+        "url": "https://healthcaredirect.co/medical-disposables/",
+        "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+        "snapshot": "2026-04-14"
+      },
+      "status": "needs_review",
+      "flags": [
+        {
+          "kind": "missing",
+          "field": "packing",
+          "note": "No pack size, BFE rating or standard (e.g. EN 14683) stated."
+        }
+      ]
+    }
+  ],
+  "site_flags": [
+    {
+      "kind": "outdated",
+      "area": "security",
+      "note": "Live site fails browser certificate checks (ERR_CERT_COMMON_NAME_INVALID), seen 12 Dec 2026."
+    },
+    {
+      "kind": "outdated",
+      "area": "platform",
+      "note": "Runs WordPress 5.6 (released 2020); footer says © 2019."
+    },
+    {
+      "kind": "missing",
+      "area": "pages",
+      "note": "Safety gear and rubber bands pages are not available live or in the archive."
+    },
+    {
+      "kind": "missing",
+      "area": "images",
+      "note": "No product photos were archived; originals must come from HCD. Image-to-product matching is by page order and needs confirmation."
+    },
+    {
+      "kind": "missing",
+      "area": "data",
+      "note": "No SKUs, prices, stock levels, brochures or certificates anywhere on the site."
+    },
+    {
+      "kind": "inconsistent",
+      "area": "branding",
+      "note": "Home page credits industrial gloves to 'HealthCare' while the products page brands them 'HandCare'."
+    },
+    {
+      "kind": "inconsistent",
+      "area": "contacts",
+      "note": "Brief gives sales@hcdke.com and +254 722 513 637; site also lists enquiries@ and reception@, two more mobiles and two landlines. Choose which go on posts."
+    },
+    {
+      "kind": "outdated",
+      "area": "content",
+      "note": "'Our Policies' page is titled 'Auto Draft' and shows only images; home slider uses template images (appointment, services, test results) from a medical clinic theme."
+    },
+    {
+      "kind": "inconsistent",
+      "area": "content",
+      "note": "Fishing Industries icon alt text says 'Food Industries'; typo 'for for' in the first-aid blurb."
+    },
+    {
+      "kind": "missing",
+      "area": "social",
+      "note": "No Instagram account linked from the site."
+    },
+    {
+      "kind": "unverifiable",
+      "area": "claims",
+      "note": "Home page says 'leading specialist' and 'Market Leaders'; superlatives need evidence before use in ads."
+    },
+    {
+      "kind": "unverifiable",
+      "area": "clients",
+      "note": "Client logos (e.g. Java House, Brookside) should not be used in posts without each client's permission."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://healthcaredirect.co/",
+      "archived": "https://web.archive.org/web/20260815182157/https://healthcaredirect.co/",
+      "snapshot": "2026-08-15"
+    },
+    {
+      "url": "https://healthcaredirect.co/about-us/",
+      "archived": "https://web.archive.org/web/20260414020915/https://healthcaredirect.co/about-us/",
+      "snapshot": "2026-04-14"
+    },
+    {
+      "url": "https://healthcaredirect.co/contact-us/",
+      "archived": "https://web.archive.org/web/20260414021941/https://healthcaredirect.co/contact-us/",
+      "snapshot": "2026-04-14"
+    },
+    {
+      "url": "https://healthcaredirect.co/products/",
+      "archived": "https://web.archive.org/web/20260516021327/https://healthcaredirect.co/products/",
+      "snapshot": "2026-05-16"
+    },
+    {
+      "url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+      "archived": "https://web.archive.org/web/20260414024902/https://healthcaredirect.co/handcare-disposable-gloves/",
+      "snapshot": "2026-04-14"
+    },
+    {
+      "url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "archived": "https://web.archive.org/web/20260815195228/https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+      "snapshot": "2026-08-15"
+    },
+    {
+      "url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+      "archived": "https://web.archive.org/web/20260815191851/https://healthcaredirect.co/healthcare-first-aid-kits/",
+      "snapshot": "2026-08-15"
+    },
+    {
+      "url": "https://healthcaredirect.co/medical-disposables/",
+      "archived": "https://web.archive.org/web/20260414015744/https://healthcaredirect.co/medical-disposables/",
+      "snapshot": "2026-04-14"
+    },
+    {
+      "url": "https://healthcaredirect.co/our-policies/",
+      "archived": "https://web.archive.org/web/20260311104218/https://healthcaredirect.co/our-policies/",
+      "snapshot": "2026-03-11"
+    }
+  ]
+}

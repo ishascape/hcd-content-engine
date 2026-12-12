@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HealthCare Direct · Content Engine
 
-## Getting Started
+An AI social content studio for HealthCare Direct (K) Ltd (Nairobi, est. 1996) and its HealthCare and HandCare brands. Choose confirmed products, write a brief, and the app plans the posts, writes captions, designs on-brand graphics around the real product photo, checks them, and takes them through review, approval, scheduling and (simulated) publishing.
 
-First, run the development server:
+This is **Phase 1**: website ingestion, product library, brand kit, content studio, strategy, captions, graphics, visual editing, approval and export. See [docs/roadmap.md](docs/roadmap.md).
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+No keys are needed to try it. Without credentials every integration runs in a labelled demo mode, shown in the sidebar and on Settings:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Integration | Without keys | With keys |
+| --- | --- | --- |
+| Database, auth, files | Local JSON file and files in `.data/`, one demo admin | Supabase Postgres, Auth and Storage |
+| Strategy and copy | Rule-based templates that use only confirmed facts | Claude (`claude-opus-5-5`) with schema-validated output |
+| Backgrounds | Built-in gradients and shapes | OpenAI image generation (backgrounds only) |
+| Background removal | Built-in, plain light backgrounds only | remove.bg |
+| Publishing | Simulated, nothing leaves the app | Meta Graph API, only with `META_LIVE_PUBLISHING=true` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `.env.example` to `.env.local` to turn integrations on. `npm run seed:reset` wipes the local demo data; the catalogue is re-seeded on the next request.
 
-## Learn More
+## Try the main flow
 
-To learn more about Next.js, take a look at the following resources:
+1. **Product Library** → open *Nitrile Examination Gloves – Powder-free (Yellow)*. Imported products start as *Needs review*. Upload the real product photo, tick the selling points the AI may use, and press **Confirm product**.
+2. **Content Studio** → select the gloves and write: *Create five professional Instagram and Facebook posts promoting these gloves to hospitals and food processing companies in Kenya.*
+3. You get five distinct concepts (spotlight, features, industry, supplier, bulk) for both audiences, each in 4:5, 1:1, 9:16 and 1.91:1, with captions, hashtags, alt text, quality checks and proposed EAT publishing slots.
+4. Ask for changes in the chat: *Make the product larger*, *Remove the blue background*, *Reduce the amount of text*, *Create three variations*. Each change makes a new version.
+5. **Edit layers** opens the visual editor (drag, resize, text, colours, layers, undo/redo, align, platform previews, PNG/JPEG export, templates).
+6. **Approval Queue** → approve, then schedule. Any later edit withdraws approval. Scheduled posts publish exactly the approved version (checked by content hash).
+7. **Content Calendar** → drag posts between days; *Publish due posts now* runs the simulated publisher.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Safeguards built in
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Only **confirmed** products can be used, and only the selling points and **verified** certifications a person approved can appear as claims. A rule-based claim guard checks every headline, caption and text layer, even in Claude mode, and blocks invented certifications, standards, sterility, clinical or health-outcome claims, superlatives, prices and availability.
+- Product photos are composited, never generated or redrawn, and always keep their aspect ratio. AI is used only for backgrounds.
+- Nothing publishes without a person approving that exact version. Editing invalidates approval. Publishing is idempotent per post, version and platform.
+- Simulated AI and publishing are labelled as such everywhere. Quality checks never claim legal or medical compliance.
+- Secrets stay on the server. The browser only receives the public Supabase URL and anon key.
+- Sensitive products (for example adult diapers) get a tone check against fear-based or undignified wording.
 
-## Deploy on Vercel
+## Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| | |
+| --- | --- |
+| `npm run dev` | Development server |
+| `npm run build` / `npm start` | Production build |
+| `npm test` | Vitest: the end-to-end pipeline and unit tests (demo mode, nothing is published) |
+| `npm run typecheck` | TypeScript |
+| `npm run lint` | ESLint |
+| `npm run seed:reset` | Reset local demo data |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Docs
+
+- [Architecture](docs/architecture.md)
+- [API and integrations](docs/integrations.md) (Claude, image generation, background removal, Meta)
+- [Deployment](docs/deployment.md) (Supabase, Vercel, cron)
+- [Roadmap](docs/roadmap.md)
+
+## Data notes
+
+healthcaredirect.co failed TLS checks during development, so the product catalogue in `seed/hcd-catalogue.json` was rebuilt from Internet Archive snapshots of the site. It has 26 products, no SKUs, no prices and no product photos (labelled placeholders are used until real photos are uploaded). Brand colours were taken from the website logo and the Figma design file and are marked unverified until checked against official guidelines.
