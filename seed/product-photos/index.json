@@ -1,0 +1,527 @@
+{
+ "source": "Photos supplied by HealthCare Direct, labelled 2026-12 and matched to the 2026 catalogue. Real photos, not yet reviewed.",
+ "photos": [
+  {
+   "file": "handcare-industrial-rubber-glove-110g.jpg",
+   "catalogue_id": "hc-industrial-gloves",
+   "product": "Industrial rubber glove, 110 g (black)",
+   "shot_type": "studio cut-out",
+   "variant": "110 g, wrist length",
+   "notes": "Weight from filename; confirm it is the Heavy Weight industrial glove range 2026: 110g, 14\", XL, double face (ref G17).",
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-industrial-rubber-gauntlet-250g.jpg",
+   "catalogue_id": "hc-industrial-gloves",
+   "product": "Industrial rubber gauntlet, 250 g (black, orange cuff)",
+   "shot_type": "studio cut-out",
+   "variant": "250 g, gauntlet",
+   "notes": "2026: 250g, 16\", XL, double face (ref G18).",
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-industrial-rubber-gauntlet-300g.jpg",
+   "catalogue_id": "hc-industrial-gloves",
+   "product": "Industrial rubber gauntlet, 300 g (black, orange cuff)",
+   "shot_type": "studio cut-out",
+   "variant": "300 g, gauntlet",
+   "notes": "2026: 300g, 18\", XL, double face (ref G19).",
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-diamond-grip-topaz-pair.jpg",
+   "catalogue_id": "hc-diamond-grip-topaz",
+   "product": "Diamond Grip Topaz gloves (pair)",
+   "shot_type": "studio cut-out",
+   "variant": "blue latex palm, knitted shell",
+   "notes": "Handcare branding visible on cuff",
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-diamond-grip-topaz-pair-02.jpg",
+   "catalogue_id": "hc-diamond-grip-topaz",
+   "product": "Diamond Grip Topaz gloves (pair)",
+   "shot_type": "studio cut-out",
+   "variant": "blue latex palm, knitted shell",
+   "notes": "Image used on the current website",
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-diamond-grip-topaz-pair-xl.jpg",
+   "catalogue_id": "hc-diamond-grip-topaz",
+   "product": "Diamond Grip Topaz gloves (pair, size XL)",
+   "shot_type": "studio cut-out",
+   "variant": "XL",
+   "notes": "No visible branding; confirm Topaz vs cold-room variant",
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-diamond-grip-topaz-single.jpg",
+   "catalogue_id": "hc-diamond-grip-topaz",
+   "product": "Diamond Grip Topaz glove (single)",
+   "shot_type": "studio cut-out",
+   "variant": "yellow cuff edge",
+   "notes": "Confirm Topaz vs cold-room variant",
+   "use_in_ads": true
+  },
+  {
+   "file": "nitrile-full-dip-industrial-glove.jpg",
+   "catalogue_id": "hc-nitrile-industrial-gloves",
+   "product": "Nitrile full dip industrial glove, knit wrist (blue)",
+   "shot_type": "studio cut-out",
+   "variant": "heavy weight, knit wrist",
+   "notes": "Glove shows another maker's 'ST' logo, not HandCare. Check before using in HandCare ads",
+   "use_in_ads": false
+  },
+  {
+   "file": "handcare-household-glove-yellow.jpg",
+   "catalogue_id": "hc-household-gloves",
+   "product": "Household glove (yellow)",
+   "shot_type": "studio cut-out",
+   "variant": "yellow",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-household-glove-pink.jpg",
+   "catalogue_id": "hc-household-gloves",
+   "product": "Household glove (pink)",
+   "shot_type": "studio cut-out",
+   "variant": "pink",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-nitrile-exam-powderfree-box-front.jpg",
+   "catalogue_id": "hc-nitrile-exam-powderfree",
+   "product": "Nitrile examination gloves, powder-free: box front",
+   "shot_type": "packaging front",
+   "variant": "yellow box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-nitrile-exam-powderfree-box-side-l.jpg",
+   "catalogue_id": "hc-nitrile-exam-powderfree",
+   "product": "Nitrile examination gloves, powder-free: box side, size L",
+   "shot_type": "packaging side",
+   "variant": "size L",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-nitrile-exam-powderfree-box-back.jpg",
+   "catalogue_id": "hc-nitrile-exam-powderfree",
+   "product": "Nitrile examination gloves, powder-free: box back",
+   "shot_type": "packaging back",
+   "variant": "yellow box",
+   "notes": "Shows lot and date panel; dates visible are 2016-2021, avoid in ads",
+   "use_in_ads": false
+  },
+  {
+   "file": "handcare-latex-exam-powderfree-box-front.jpg",
+   "catalogue_id": "hc-latex-exam-powderfree",
+   "product": "Latex examination gloves, powder-free: box front",
+   "shot_type": "packaging front",
+   "variant": "green box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-latex-exam-powderfree-box-side-m.jpg",
+   "catalogue_id": "hc-latex-exam-powderfree",
+   "product": "Latex examination gloves, powder-free: box side, size M",
+   "shot_type": "packaging side",
+   "variant": "size M",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-latex-exam-powderfree-box-back.jpg",
+   "catalogue_id": "hc-latex-exam-powderfree",
+   "product": "Latex examination gloves, powder-free: box back",
+   "shot_type": "packaging back",
+   "variant": "green box",
+   "notes": "Shows dated lot panel (2018-2023); avoid in ads",
+   "use_in_ads": false
+  },
+  {
+   "file": "handcare-latex-exam-powdered-box-front.jpg",
+   "catalogue_id": "hc-latex-exam-powdered",
+   "product": "Latex examination gloves, powdered: box front",
+   "shot_type": "packaging front",
+   "variant": "blue box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-latex-exam-powdered-box-side-m.jpg",
+   "catalogue_id": "hc-latex-exam-powdered",
+   "product": "Latex examination gloves, powdered: box side, size M",
+   "shot_type": "packaging side",
+   "variant": "size M",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-latex-exam-powdered-box-back.jpg",
+   "catalogue_id": "hc-latex-exam-powdered",
+   "product": "Latex examination gloves, powdered: box back",
+   "shot_type": "packaging back",
+   "variant": "blue box",
+   "notes": "Shows dated lot panel (2018-2023); avoid in ads",
+   "use_in_ads": false
+  },
+  {
+   "file": "handcare-latex-surgical-sterile-box-front.jpg",
+   "catalogue_id": "hc-latex-surgical-sterile",
+   "product": "Latex surgical gloves, sterile: box front",
+   "shot_type": "packaging front",
+   "variant": "50 pairs",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "handcare-latex-surgical-sterile-box-side.jpg",
+   "catalogue_id": "hc-latex-surgical-sterile",
+   "product": "Latex surgical gloves, sterile: box side, size 7\u00bd",
+   "shot_type": "packaging side",
+   "variant": "size 7\u00bd",
+   "notes": "Shows expiry 11/2022; avoid in ads",
+   "use_in_ads": false
+  },
+  {
+   "file": "healthcare-bouffant-cap-white-on-model.jpg",
+   "catalogue_id": "hc-hair-nets",
+   "product": "Bouffant cap / hair net (white), worn",
+   "shot_type": "on-model",
+   "variant": "white",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-bouffant-cap-blue-on-model.jpg",
+   "catalogue_id": "hc-hair-nets",
+   "product": "Bouffant cap / hair net (blue), worn",
+   "shot_type": "on-model",
+   "variant": "blue, side profile",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-nurse-hair-nets-21in-white-pack.jpg",
+   "catalogue_id": "hc-hair-nets",
+   "product": "Nurse hair nets 21 inch (white), pack of 100",
+   "shot_type": "packaging front",
+   "variant": "white",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-nurse-hair-nets-21in-blue-pack.jpg",
+   "catalogue_id": "hc-hair-nets",
+   "product": "Nurse hair nets 21 inch (blue), pack of 100",
+   "shot_type": "packaging front",
+   "variant": "blue",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-surgical-mask-on-model.jpg",
+   "catalogue_id": "hc-surgical-masks",
+   "product": "Surgical face mask, worn",
+   "shot_type": "on-model",
+   "variant": "green 3-ply",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-surgical-mask-and-cap-on-model.jpg",
+   "catalogue_id": "hc-surgical-masks",
+   "product": "Surgical face mask with bouffant cap, worn",
+   "shot_type": "on-model",
+   "variant": "mask + blue cap",
+   "notes": "Image used on the current website",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-3ply-surgical-mask-box-front.jpg",
+   "catalogue_id": "hc-surgical-masks",
+   "product": "3 ply sterile surgical face mask, loop: box front",
+   "shot_type": "packaging front",
+   "variant": "small box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-3ply-surgical-mask-box-front-02.jpg",
+   "catalogue_id": "hc-surgical-masks",
+   "product": "3 ply sterile surgical face mask, loop: box front",
+   "shot_type": "packaging front",
+   "variant": "large box",
+   "notes": "Shows batch dates 2018-2023; avoid close crops in ads",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-polythene-apron-blue-on-model.png",
+   "catalogue_id": "hc-polythene-aprons",
+   "product": "Polythene apron (blue), worn, with shoe covers",
+   "shot_type": "on-model",
+   "variant": "blue, cropped at neck",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-apron-cap-shoe-covers-full-length.jpg",
+   "catalogue_id": "hc-polythene-aprons",
+   "product": "Polythene apron, bouffant cap and shoe covers, full length",
+   "shot_type": "on-model",
+   "variant": "blue set",
+   "notes": "Also shows hc-shoe-covers and hc-hair-nets",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-shoe-covers-non-woven-pack.jpg",
+   "catalogue_id": "hc-shoe-covers",
+   "product": "Sterile medical shoe covers, non-woven: pack",
+   "shot_type": "packaging front",
+   "variant": "white/blue",
+   "notes": "2026 catalogue lists PE shoe covers only; confirm non-woven is still sold.",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-shoe-covers-cpe-pack.jpg",
+   "catalogue_id": "hc-shoe-covers",
+   "product": "Sterile medical shoe covers, CPE, pack of 100",
+   "shot_type": "packaging front",
+   "variant": "blue",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-gauze-swabs-pack.jpg",
+   "catalogue_id": "hc-gauze-swabs",
+   "product": "Sterile gauze swabs: pack",
+   "shot_type": "packaging front",
+   "variant": "5 pcs, 12 ply",
+   "notes": "Shows expiry 10/2022; avoid in ads",
+   "use_in_ads": false
+  },
+  {
+   "file": "healthcare-crepe-bandage-15cm.jpg",
+   "catalogue_id": "hc-crepe-bandage",
+   "product": "Crepe bandage, 15 cm \u00d7 4.5 m",
+   "shot_type": "packaging front",
+   "variant": "15 cm",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-crepe-bandage-10cm.jpg",
+   "catalogue_id": "hc-crepe-bandage",
+   "product": "Crepe bandage, 10 cm \u00d7 4.5 m",
+   "shot_type": "packaging front",
+   "variant": "10 cm",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-crepe-bandage-5cm.jpg",
+   "catalogue_id": "hc-crepe-bandage",
+   "product": "Crepe bandage, 5 cm \u00d7 4.5 m",
+   "shot_type": "packaging front",
+   "variant": "5 cm",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-adult-diapers-xl.jpg",
+   "catalogue_id": "hc-adult-diapers",
+   "product": "Adult disposable diapers, XL (8 pack)",
+   "shot_type": "packaging front",
+   "variant": "XL, 52-68 in waist",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-adult-diapers-l.jpg",
+   "catalogue_id": "hc-adult-diapers",
+   "product": "Adult disposable diapers, L (10 pack)",
+   "shot_type": "packaging front",
+   "variant": "L, 40-56 in waist",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-adult-diapers-m.jpg",
+   "catalogue_id": "hc-adult-diapers",
+   "product": "Adult disposable diapers, M (10 pack)",
+   "shot_type": "packaging front",
+   "variant": "M, 32-44 in waist",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-first-aid-kit-personal.jpg",
+   "catalogue_id": "hc-firstaid-personal",
+   "product": "First aid kit, compact / personal",
+   "shot_type": "packaging front",
+   "variant": "compact case",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-first-aid-kit-psv.jpg",
+   "catalogue_id": "hc-firstaid-general",
+   "product": "First aid kit, PSV compliant (25 items)",
+   "shot_type": "packaging front",
+   "variant": "PSV case",
+   "notes": "Catalogue lists it as General Purpose; label says PSV compliant, confirm Matches the 2026 Wall Mountable Medium / PSV compliant kit (ref F2, 25 items).",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-first-aid-kit-occupational.jpg",
+   "catalogue_id": "hc-firstaid-industrial",
+   "product": "First aid kit, occupational (wall unit)",
+   "shot_type": "packaging front",
+   "variant": "wall box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-mask-on-model.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Disposable dust mask, worn",
+   "shot_type": "on-model",
+   "variant": "white moulded",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-masks-box-front.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Dust masks, box of 50",
+   "shot_type": "packaging front",
+   "variant": "yellow box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-filter-mask-grade-a-box-yellow.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Disposable non-toxic dust & filter mask, Grade A, box of 50",
+   "shot_type": "packaging front",
+   "variant": "yellow box",
+   "notes": "Yellow box = heavy gauge in the 2026 catalogue.",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-conformity-filter-mask-grade-a-box.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Disposable non-toxic conformity & filter mask, Grade A, box of 50",
+   "shot_type": "packaging front",
+   "variant": "white box",
+   "notes": "Confirm whether this is the blue box light gauge mask.",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-mask-box-back-features.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Dust mask box back: features diagram",
+   "shot_type": "packaging back",
+   "variant": "white box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-mask-box-back-instructions.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Dust mask box back: fitting instructions and uses",
+   "shot_type": "packaging back",
+   "variant": "white box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-n95-dust-mask-box-front.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "N95 dust masks, box of 20",
+   "shot_type": "packaging front",
+   "variant": "yellow/black box",
+   "notes": "N95 is a regulated rating: verify certification before claiming it N95 is not in the 2026 catalogue or price list, and N95 is a regulated rating. Do not use until certification is confirmed. N95 printed on box: regulated rating, do not claim. Not used in designs.",
+   "use_in_ads": false
+  },
+  {
+   "file": "healthcare-n95-dust-mask-box-back.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "N95 dust masks: box back, use instructions",
+   "shot_type": "packaging back",
+   "variant": "",
+   "notes": "N95 is not in the 2026 catalogue or price list, and N95 is a regulated rating. Do not use until certification is confirmed. N95 printed on box: regulated rating, do not claim. Not used in designs.",
+   "use_in_ads": false
+  },
+  {
+   "file": "twin-cartridge-respirator-on-model.jpg",
+   "catalogue_id": "hc-respirators",
+   "product": "Twin cartridge half-face respirator, worn",
+   "shot_type": "on-model",
+   "variant": "black, yellow filters",
+   "notes": "2026: twin half face respirator.",
+   "use_in_ads": true
+  },
+  {
+   "file": "half-mask-dust-respirator-on-model.jpg",
+   "catalogue_id": "hc-dust-filter-mask",
+   "product": "Half mask dust respirator (blue), worn",
+   "shot_type": "on-model",
+   "variant": "blue frame",
+   "notes": "Looks like the 2026 Dust Filter plastic mask (blue); confirm.",
+   "use_in_ads": true
+  },
+  {
+   "file": "safety-goggles-on-model.jpg",
+   "catalogue_id": "hc-goggles",
+   "product": "Safety goggles, worn",
+   "shot_type": "on-model",
+   "variant": "clear, three-quarter view",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "safety-goggles-on-model-02.jpg",
+   "catalogue_id": "hc-goggles",
+   "product": "Safety goggles, worn",
+   "shot_type": "on-model",
+   "variant": "clear, front view",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "ear-muffs-on-model-front.jpg",
+   "catalogue_id": "hc-ear-muffs",
+   "product": "Ear muffs, worn",
+   "shot_type": "on-model",
+   "variant": "red, front view",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "ear-muffs-on-model-side.jpg",
+   "catalogue_id": "hc-ear-muffs",
+   "product": "Ear muffs, worn",
+   "shot_type": "on-model",
+   "variant": "red, side profile",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "corded-ear-plugs-on-model.jpg",
+   "catalogue_id": "hc-ear-plugs",
+   "product": "Corded ear plugs, worn",
+   "shot_type": "on-model",
+   "variant": "orange cord",
+   "notes": null,
+   "use_in_ads": true
+  }
+ ]
+}

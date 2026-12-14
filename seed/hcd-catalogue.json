@@ -1,0 +1,2566 @@
+{
+ "generated": "2026-12-14",
+ "source_of_truth": [
+  "Catalogue 2026 (v1.1, 7 Jun 2025) for products, specs, brand",
+  "Price list 1 Oct 2026 for product codes, pack sizes and availability (prices internal only)",
+  "Website archive (Mar–Aug 2026) only where the catalogue is silent"
+ ],
+ "company": {
+  "legal_name": "HealthCare Direct (K) Ltd",
+  "catalogue_name": "HealthCare (K) Limited / HealthCare Direct (K) Limited",
+  "founded": "1996-07-04",
+  "location": "Nairobi, Kenya",
+  "tagline_catalogue": "Direct importers and distributors of medical disposables, first aid kits, personal protective equipment and rubber bands.",
+  "vision": "To be the regional leaders of provision of Personal Protective Equipment and Medical Disposables.",
+  "address": "Unit 23/24, Alpha Centre, Mombasa Road, P.O. Box 46414-GPO 00100, Nairobi, Kenya",
+  "hours": {
+   "mon_fri": "08:00–16:45",
+   "sat": "08:00–12:30",
+   "source": "website"
+  },
+  "phones": {
+   "mobile": [
+    "+254 722 513 637",
+    "+254 733 570 419",
+    "+254 703 238 548 (price list and website only)"
+   ],
+   "landline": [
+    "+254 20 356 6670",
+    "+254 20 351 2808",
+    "+254 20 359 5747"
+   ],
+   "fax": "+254 20 815 5600"
+  },
+  "emails": [
+   "enquiries@hcdke.com",
+   "sales@hcdke.com",
+   "reception@hcdke.com (website only)"
+  ],
+  "website": "healthcaredirect.co",
+  "social": {
+   "facebook": "https://www.facebook.com/healthcaredirectke/",
+   "linkedin": "https://www.linkedin.com/company/healthcare-direct-kenya/",
+   "instagram": null
+  },
+  "post_contacts_default": {
+   "website": "healthcaredirect.co",
+   "email": "sales@hcdke.com",
+   "phone": "+254 722 513 637",
+   "location": "Nairobi, Kenya"
+  },
+  "trademarks": [
+   {
+    "brand": "HealthCare",
+    "classes": {
+     "5": "bandages",
+     "9": "masks and helmets",
+     "10": "medical disposables",
+     "17": "rubber bands",
+     "25": "adult diapers, ear muffs, hi-vis waist clothing"
+    }
+   },
+   {
+    "brand": "HandCare",
+    "classes": {
+     "9": "safety gloves",
+     "10": "surgical and examination gloves"
+    }
+   },
+   {
+    "brand": "HealthCare First Aid Kits",
+    "classes": {
+     "10": "medical and surgical equipment"
+    }
+   },
+   {
+    "brand": "(butterfly mark)",
+    "classes": {
+     "16": "stationery"
+    }
+   }
+  ],
+  "registrations": "All necessary products and suppliers registered with the Pharmacy and Poisons Board and the Anti-Counterfeit Authority (catalogue claim).",
+  "awards": [
+   {
+    "year": 2022,
+    "award": "KPMG / Nation Media Group Top 100 Mid-Sized Companies: No. 1 Top Family Business; No. 1 Top Woman CEO of the Year"
+   },
+   {
+    "year": 2011,
+    "award": "Top 100, No. 14"
+   },
+   {
+    "year": 2010,
+    "award": "Top 100, No. 22"
+   },
+   {
+    "year": 2009,
+    "award": "Top 100, No. 81"
+   }
+  ],
+  "csr": {
+   "programme": "Project Mobility Matters",
+   "since": 2018,
+   "wheelchairs_donated": 1785,
+   "mobility_aids_donated": 1050,
+   "partners": [
+    "The Amara Charitable Trust",
+    "Teresa's homes for the elderly & disabled",
+    "Lions clubs",
+    "Rotary clubs"
+   ],
+   "other": "School fees, hospital treatment, medicines and food parcels since 1996",
+   "as_of": "catalogue v1.1, 7 Jun 2025"
+  },
+  "industries": [
+   "Hospitals & clinics",
+   "Dental",
+   "Laboratories",
+   "Food processing",
+   "Horticulture / flower farms",
+   "Construction & hardware",
+   "Manufacturing & industry",
+   "Retail & wholesale",
+   "Schools & offices",
+   "Transport / PSV",
+   "Banks",
+   "Fishing"
+  ]
+ },
+ "brand_kit": {
+  "parent": {
+   "name": "HealthCare Direct (K) Limited",
+   "mark": "Butterfly made of two hands (red and blue)",
+   "wordmark": "'HealthCare' and '(K) Limited' in a serif (Times-style), 'Direct' in brush script",
+   "logo_files": [
+    "catalogue/images: none extracted (logo is vector in the PDF); request SVG/AI from the designer of the catalogue"
+   ]
+  },
+  "sub_brands": [
+   {
+    "name": "HandCare",
+    "scope": "Medical disposable, surgical and industrial gloves",
+    "mark": "Butterfly mark + 'Handcare' serif wordmark on packaging; hand-line icon on trademark list",
+    "packaging_colours": {
+     "latex powdered": "cyan/blue box or red/coral box",
+     "latex powder-free": "green box",
+     "nitrile powder-free": "yellow box",
+     "surgical": "white pouch, red bars",
+     "polythene": "white pack, red bars"
+    }
+   },
+   {
+    "name": "HealthCare",
+    "scope": "Adult diapers, first aid kits, safety gear, bandages, thermometers, rubber bands",
+    "mark": "Butterfly mark + 'HealthCare' serif wordmark",
+    "packaging_colours": {
+     "adult diapers": "yellow and royal blue",
+     "first aid kits": "black label, red header, green cross",
+     "bandages": "cyan and white"
+    }
+   }
+  ],
+  "colours": [
+   {
+    "name": "Butterfly Navy",
+    "hex": "#2E3192",
+    "source": "logo in catalogue (vector, process 100/100/0/0)",
+    "role": "primary"
+   },
+   {
+    "name": "Butterfly Red",
+    "hex": "#ED1C24",
+    "source": "logo in catalogue (process M100 Y100)",
+    "role": "accent"
+   },
+   {
+    "name": "Butterfly Cyan",
+    "hex": "#00ADEF",
+    "source": "logo in catalogue (process C100)",
+    "role": "secondary"
+   },
+   {
+    "name": "Deep Navy",
+    "hex": "#2D307E",
+    "source": "catalogue cover band",
+    "role": "dark backgrounds"
+   },
+   {
+    "name": "Aqua",
+    "hex": "#54C7DF",
+    "source": "catalogue cover",
+    "role": "supporting"
+   },
+   {
+    "name": "Sky Tint",
+    "hex": "#CCEFFC",
+    "source": "catalogue page header bars (also #E6F7FD)",
+    "role": "light backgrounds"
+   },
+   {
+    "name": "Heading Blue",
+    "hex": "#2A3E92",
+    "source": "catalogue body headings",
+    "role": "text"
+   }
+  ],
+  "superseded_colours": "Earlier website-derived values (#2C2C7E, #CD2122, #23BEF4, #00BFFF, #3695EB) are replaced by the catalogue values above.",
+  "typography_in_catalogue": {
+   "headings": "Gotham Medium / Bold (section bars, uppercase)",
+   "body": "Open Sans",
+   "wordmark": "Times Roman + Brush Script",
+   "other": "Arial, Helvetica Condensed Bold, Optima, Aldine 401 on packaging"
+  },
+  "layout_language": "White pages, sky-tint header bar with butterfly icon and uppercase navy title, red label tabs for product names, cut-out product photos on white, diagonal navy/aqua bands on the cover."
+ },
+ "products": [
+  {
+   "id": "hc-latex-exam-powdered",
+   "name": "Latex Examination Gloves, Powdered",
+   "brand": "HandCare",
+   "category": "Gloves > Medical disposable gloves",
+   "skus": [
+    "G1"
+   ],
+   "catalogue_page": 2,
+   "specifications": {
+    "material": "Natural rubber latex",
+    "aql": "1.5",
+    "sterile": false,
+    "powder": "Powdered",
+    "protein": "Low"
+   },
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "10 boxes"
+   },
+   "applications": [
+    "Hospitals / clinical",
+    "Laboratories",
+    "Doctors / dentists",
+    "Food processing"
+   ],
+   "certifications_claimed": [
+    {
+     "claim": "ISO 9001:2015",
+     "where": "catalogue page 2, blue box"
+    },
+    {
+     "claim": "CGSB",
+     "where": "blue box"
+    },
+    {
+     "claim": "CE",
+     "where": "blue and red boxes"
+    },
+    {
+     "claim": "CE MDR 2017/745 Class I",
+     "where": "red box"
+    }
+   ],
+   "certifications_verified": [],
+   "country_of_origin": "Thailand and Malaysia (two sources on price list)",
+   "images": [
+    {
+     "path": "catalogue/images/latex-exam-gloves.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/packaging-latex-exam-powdered-blue-box.png",
+     "role": "packaging"
+    },
+    {
+     "path": "catalogue/images/packaging-latex-exam-powdered-red-box.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "sizes",
+     "note": "Catalogue lists S/M/L for latex exam gloves; price list offers powdered in M and L only."
+    },
+    {
+     "kind": "inconsistent",
+     "field": "packaging",
+     "note": "Two powdered latex box designs (blue: ISO 9001:2015, CGSB, CE; red: CE MDR Class I, finger textured). Confirm which box goes with which origin."
+    },
+    {
+     "kind": "unverifiable",
+     "field": "certifications",
+     "note": "Marks appear on packaging; attach certificates before using them in copy."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-latex-exam-powderfree",
+   "name": "Latex Examination Gloves, Powder-free",
+   "brand": "HandCare",
+   "category": "Gloves > Medical disposable gloves",
+   "skus": [
+    "G20"
+   ],
+   "catalogue_page": 2,
+   "specifications": {
+    "material": "Natural rubber latex",
+    "aql": "1.5",
+    "sterile": false,
+    "powder": "Powder-free",
+    "surface": "Textured",
+    "protein": "Low"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "10 boxes"
+   },
+   "applications": [
+    "Hospitals / clinical",
+    "Laboratories",
+    "Doctors / dentists",
+    "Food processing"
+   ],
+   "certifications_claimed": [
+    {
+     "claim": "TGA",
+     "where": "green box"
+    },
+    {
+     "claim": "ISO 9001",
+     "where": "green box"
+    },
+    {
+     "claim": "CGSB",
+     "where": "green box"
+    },
+    {
+     "claim": "CE",
+     "where": "green box"
+    },
+    {
+     "claim": "FDA",
+     "where": "green box"
+    }
+   ],
+   "certifications_verified": [],
+   "country_of_origin": "Malaysia",
+   "images": [
+    {
+     "path": "catalogue/images/latex-exam-gloves.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/packaging-latex-exam-powderfree-green-box.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "unverifiable",
+     "field": "certifications",
+     "note": "TGA and FDA marks on the box are strong claims; confirm registration numbers before any post mentions them."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-nitrile-exam-powderfree",
+   "name": "Nitrile Examination Gloves, Powder-free",
+   "brand": "HandCare",
+   "category": "Gloves > Medical disposable gloves",
+   "skus": [
+    "G3"
+   ],
+   "catalogue_page": 2,
+   "specifications": {
+    "material": "Nitrile",
+    "aql": "1.5",
+    "sterile": false,
+    "powder": "Powder-free",
+    "surface": "Finger textured",
+    "latex_free": true
+   },
+   "sizes": [
+    "M",
+    "L"
+   ],
+   "colours": [
+    "Blue (photo)"
+   ],
+   "packing": {
+    "per_carton": "10 boxes"
+   },
+   "applications": [
+    "Hospitals / clinical",
+    "Laboratories",
+    "Doctors / dentists",
+    "Food processing",
+    "Cleaning"
+   ],
+   "certifications_claimed": [
+    {
+     "claim": "CE MDR 2017/745 Class I",
+     "where": "yellow box"
+    },
+    {
+     "claim": "ISO 9001",
+     "where": "yellow box"
+    }
+   ],
+   "certifications_verified": [],
+   "country_of_origin": "Thailand",
+   "images": [
+    {
+     "path": "catalogue/images/nitrile-exam-gloves.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/packaging-nitrile-exam-powderfree-yellow-box.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "website",
+     "note": "Website still lists a powdered blue and a powder-free yellow nitrile glove; catalogue and price list carry powder-free only."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-latex-surgical-sterile",
+   "name": "Latex Surgical Gloves, Sterile",
+   "brand": "HandCare",
+   "category": "Gloves > Surgical gloves",
+   "skus": [
+    "G2"
+   ],
+   "catalogue_page": 3,
+   "specifications": {
+    "material": "Natural rubber latex",
+    "aql": "1.5",
+    "sterile": true,
+    "powder": "Powdered (absorbable corn starch, USP)",
+    "shape": "Anatomic",
+    "surface": "Micro-rough",
+    "standard": "Manufactured in accordance with ASTM D",
+    "ec_rep": "HBM Medical, Dalkey, Co Dublin, Ireland"
+   },
+   "sizes": [
+    "7.0",
+    "7.5",
+    "8.0"
+   ],
+   "colours": [],
+   "packing": {
+    "per_pouch": "1 pair",
+    "per_pack": "50 pairs",
+    "per_carton": "6 packs"
+   },
+   "applications": [
+    "Surgical",
+    "Hospitals / clinical",
+    "Laboratories",
+    "Doctors / dentists",
+    "Food handling"
+   ],
+   "certifications_claimed": [
+    {
+     "claim": "ISO 13485",
+     "where": "pouch"
+    },
+    {
+     "claim": "CE 2797, EU MDR 2017/745 Class IIa",
+     "where": "pouch"
+    }
+   ],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/latex-surgical-gloves.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/packaging-latex-surgical-gloves-pouch.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "sizes",
+     "note": "Catalogue lists 7.0, 7.5, 8.0; price list lists 7.5 only."
+    },
+    {
+     "kind": "inconsistent",
+     "field": "specifications.aql",
+     "note": "Website said AQL 1.0; catalogue and pouch say AQL 1.5. Catalogue wins."
+    },
+    {
+     "kind": "outdated",
+     "field": "specifications.powder",
+     "note": "Powdered surgical gloves are banned in the US (FDA, 2017); avoid positioning them as best practice for hospitals."
+    },
+    {
+     "kind": "restriction",
+     "field": "copy",
+     "note": "Packaging carries a latex allergy caution; posts about latex gloves should not claim hypoallergenic or allergy-safe."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-polythene-gloves",
+   "name": "Polythene Gloves",
+   "brand": "HandCare",
+   "category": "Gloves > Medical disposable gloves",
+   "skus": [
+    "G4"
+   ],
+   "catalogue_page": 3,
+   "specifications": {
+    "material": "LDPE (catalogue text) or HDPE (pack artwork)"
+   },
+   "sizes": [
+    "Large"
+   ],
+   "colours": [
+    "Clear"
+   ],
+   "packing": {
+    "per_pack": "100 pcs",
+    "per_carton": "100 packs"
+   },
+   "applications": [
+    "Hygiene",
+    "Food handling",
+    "Wet handling",
+    "Packaging",
+    "Dispensing"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/polythene-gloves.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/packaging-hdpe-polythene-gloves-pack.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "specifications.material",
+     "note": "Catalogue heading says LDPE; pack artwork says HDPE. Confirm."
+    },
+    {
+     "kind": "outdated",
+     "field": "certifications",
+     "note": "Website claimed ISO 13485:2016; catalogue does not. Drop the claim unless a certificate exists."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-cotton-knitted",
+   "name": "Cotton Knitted Gloves",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G11"
+   ],
+   "catalogue_page": 4,
+   "specifications": {
+    "material": "Cotton, plain knit"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "240 pairs"
+   },
+   "applications": [
+    "General handling",
+    "Warehouse",
+    "Agriculture",
+    "Packaging"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/cotton-knitted-gloves.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-diamond-grip-topaz",
+   "name": "Diamond Grip Topaz Gloves",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G8"
+   ],
+   "catalogue_page": 4,
+   "specifications": {
+    "material": "Polycotton liner, latex palm coat",
+    "grip": "Diamond textured"
+   },
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "colours": [
+    "Blue palm, white liner (photo)"
+   ],
+   "packing": {
+    "per_carton": "144 pairs"
+   },
+   "applications": [
+    "General handling",
+    "Warehouse",
+    "Agriculture",
+    "Construction",
+    "Maintenance",
+    "Transport",
+    "Refuse collection",
+    "Packaging"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/topaz-diamond-grip-gloves.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "sizes",
+     "note": "Catalogue M/L/XL; price list M and L only."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-diamond-grip-topaz-cold",
+   "name": "Cold Room Topaz Gloves",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G8 (shared)"
+   ],
+   "catalogue_page": 4,
+   "specifications": {
+    "material": "Lined, latex palm coat (photo shows hi-vis yellow shell)"
+   },
+   "sizes": [
+    "L"
+   ],
+   "colours": [
+    "Yellow-green/blue (photo)"
+   ],
+   "packing": {
+    "per_carton": "144 pairs"
+   },
+   "applications": [
+    "Cold rooms",
+    "Pack houses"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/topaz-cold-room-gloves.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "sku",
+     "note": "Price list uses G8 for both standard and cold room Topaz; needs its own code."
+    },
+    {
+     "kind": "missing",
+     "field": "specifications",
+     "note": "No thermal rating or lining spec."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-nitrile-industrial-gloves",
+   "name": "Nitrile Industrial Gloves 13 in",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G9"
+   ],
+   "catalogue_page": 4,
+   "specifications": {
+    "material": "Nitrile, flock lined",
+    "length": "13 in"
+   },
+   "sizes": [
+    "XL"
+   ],
+   "colours": [
+    "Green (photo)"
+   ],
+   "packing": {
+    "per_carton": "144 pairs"
+   },
+   "applications": [
+    "Food processing",
+    "General industrial",
+    "Cleaning",
+    "Chemical handling"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/nitrile-industrial-gloves.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "certifications",
+     "note": "Website listed EN 420, EN 388, 'EN 3Z4'; catalogue lists none. Confirm before any EN claim."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-household-gloves",
+   "name": "Household Gloves",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G15"
+   ],
+   "catalogue_page": 5,
+   "specifications": {
+    "lining": "Flock lined",
+    "weight": "Medium"
+   },
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colours": [
+    "Yellow",
+    "Blue",
+    "Pink"
+   ],
+   "packing": {
+    "per_carton": "240 pairs"
+   },
+   "applications": [
+    "Domestic cleaning",
+    "Food processing",
+    "Industrial",
+    "Handling",
+    "Cleaning"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/household-gloves.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-industrial-gloves",
+   "name": "Industrial Gloves (Double Face)",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G17",
+    "G18",
+    "G19"
+   ],
+   "catalogue_page": 5,
+   "specifications": {
+    "variants": [
+     "14 in, 110 g (G17)",
+     "16 in, 250 g (G18)",
+     "18 in, 300 g (G19)"
+    ],
+    "face": "Two face / double face"
+   },
+   "sizes": [
+    "XL only"
+   ],
+   "colours": [
+    "Black/Orange (catalogue) or Black/Yellow (price list)"
+   ],
+   "packing": {
+    "G17": "240 pairs/ctn",
+    "G18": "72 pairs/ctn",
+    "G19": "60 pairs/ctn"
+   },
+   "applications": [
+    "Domestic",
+    "Industrial",
+    "Construction",
+    "Agricultural",
+    "Maintenance",
+    "Cleaning"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/industrial-rubber-gloves.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "colours",
+     "note": "Catalogue says black/orange; price list says black/yellow."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-leather-14",
+   "name": "Leather Gloves 14 in, Weld Plus (Grey/Yellow)",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G21"
+   ],
+   "catalogue_page": 5,
+   "specifications": {
+    "material": "Split leather",
+    "length": "14 in"
+   },
+   "sizes": [
+    "14 in"
+   ],
+   "colours": [
+    "Grey/Yellow"
+   ],
+   "packing": {
+    "per_carton": "60 pairs"
+   },
+   "applications": [
+    "Welding",
+    "Hot works",
+    "Construction",
+    "Agriculture",
+    "Maintenance",
+    "General handling"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/leather-gloves-14in-weld-plus.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "certifications",
+     "note": "Sold for welding and hot work with no EN 12477 / EN 407 rating stated."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-leather-16-double-palm",
+   "name": "Leather Gloves 16 in, Double Palm Weld Plus (Red/Yellow)",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G10"
+   ],
+   "catalogue_page": 5,
+   "specifications": {
+    "material": "Split leather, double palm",
+    "length": "16 in"
+   },
+   "sizes": [
+    "16 in"
+   ],
+   "colours": [
+    "Red/Yellow"
+   ],
+   "packing": {
+    "per_carton": "60 pairs"
+   },
+   "applications": [
+    "Welding",
+    "Hot works",
+    "Construction",
+    "Agriculture",
+    "Maintenance",
+    "General handling"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/leather-gloves-16in-double-palm.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "certifications",
+     "note": "Website claimed EN 388, EN 407; catalogue does not. Confirm."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-rigger-leather",
+   "name": "Double Palm Rigger Gloves, Leather",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [
+    "G6"
+   ],
+   "catalogue_page": null,
+   "specifications": {
+    "material": "Chrome split leather"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "120 pairs"
+   },
+   "applications": [
+    "General handling",
+    "Construction",
+    "Agriculture",
+    "Maintenance"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": false,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "images",
+     "note": "On price list and website but not in the catalogue; no photo."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-adult-diapers",
+   "name": "HealthCare Adult Diapers",
+   "brand": "HealthCare",
+   "category": "Adult diapers",
+   "skus": [
+    "B1A",
+    "B1B",
+    "(XL has no code)"
+   ],
+   "catalogue_page": 6,
+   "specifications": {
+    "waist_fit": {
+     "M": "32–44 in",
+     "L": "40–56 in (price list: up to 54 in)",
+     "XL": "52–68 in"
+    },
+    "use": "Day & night"
+   },
+   "sizes": [
+    "M",
+    "L",
+    "XL"
+   ],
+   "colours": [],
+   "packing": {
+    "M": "10 pcs/pack, 6 packs",
+    "L": "10 pcs/pack, 6 packs",
+    "XL": "8 pcs/pack, 6 packs"
+   },
+   "applications": [
+    "Incontinent patients",
+    "Hospitals / clinical"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/adult-diapers-medium-pack.png",
+     "role": "packaging"
+    },
+    {
+     "path": "catalogue/images/adult-diapers-large-pack.png",
+     "role": "packaging"
+    },
+    {
+     "path": "catalogue/images/adult-diapers-xl-pack.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/medical-disposables/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "sizes",
+     "note": "Large waist: catalogue 40–56 in, price list up to 54 in."
+    },
+    {
+     "kind": "missing",
+     "field": "sku",
+     "note": "XL has no product code."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-firstaid-personal",
+   "name": "First Aid Kit, Compact / Personal Unit",
+   "brand": "HealthCare",
+   "category": "First aid kits",
+   "skus": [
+    "F3"
+   ],
+   "catalogue_page": 6,
+   "specifications": {
+    "items": 22
+   },
+   "sizes": [
+    "Compact"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "20 pcs"
+   },
+   "applications": [
+    "Cars / vans"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/first-aid-kit-compact-case.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/first-aid-kit-compact-label.png",
+     "role": "label"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-firstaid-general",
+   "name": "First Aid Kit, Wall Mountable / PSV Compliant",
+   "brand": "HealthCare",
+   "category": "First aid kits",
+   "skus": [
+    "F2"
+   ],
+   "catalogue_page": 6,
+   "specifications": {
+    "items": 25,
+    "case": "Plastic, wall mountable"
+   },
+   "sizes": [
+    "Medium"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "20 pcs"
+   },
+   "applications": [
+    "PSV vehicles",
+    "Shops",
+    "Cars",
+    "Home use"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/first-aid-kit-wall-case.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/first-aid-kit-psv-label.png",
+     "role": "label"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "unverifiable",
+     "field": "applications",
+     "note": "'PSV compliant' is a regulatory claim; confirm against current NTSA rules before using in posts."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-firstaid-industrial",
+   "name": "First Aid Kit, Industrial / Occupational Unit",
+   "brand": "HealthCare",
+   "category": "First aid kits",
+   "skus": [
+    "F1"
+   ],
+   "catalogue_page": 6,
+   "specifications": {
+    "items": 26,
+    "case": "Metal cabinet"
+   },
+   "sizes": [
+    "Large"
+   ],
+   "colours": [],
+   "packing": {
+    "per_pack": "1 pc"
+   },
+   "applications": [
+    "First aid rooms",
+    "Industries",
+    "Schools",
+    "Offices"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/first-aid-kit-industrial-occupational.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": "https://healthcaredirect.co/healthcare-first-aid-kits/",
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "specifications.items",
+     "note": "Website said 25 items; price list says 26."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-surgical-masks",
+   "name": "3 Ply Surgical Disposable Masks",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "M2"
+   ],
+   "catalogue_page": 7,
+   "specifications": {
+    "plies": 3,
+    "fastening": "Ear loop"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_pack": "50 pcs",
+    "per_carton": "40 boxes"
+   },
+   "applications": [
+    "Hygiene",
+    "Hospitals / clinical",
+    "Laboratory",
+    "Food processing"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/surgical-mask-and-hairnet-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "inconsistent",
+     "field": "specifications.sterile",
+     "note": "Price list says 'surgical sterile'; catalogue does not say sterile. Do not claim sterile until confirmed."
+    },
+    {
+     "kind": "missing",
+     "field": "certifications",
+     "note": "No EN 14683 type or BFE stated."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-hair-nets",
+   "name": "Nurse Caps / Hair Nets 21 in",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "W2"
+   ],
+   "catalogue_page": 7,
+   "specifications": {},
+   "sizes": [
+    "21 in"
+   ],
+   "colours": [
+    "White",
+    "Blue"
+   ],
+   "packing": {
+    "per_pack": "100 pcs",
+    "per_carton": "10 packs"
+   },
+   "applications": [
+    "Hygiene",
+    "Hospitals / clinical",
+    "Food processing",
+    "Industries"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/surgical-mask-and-hairnet-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-shoe-covers",
+   "name": "Shoe Covers, PE",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "W3"
+   ],
+   "catalogue_page": 7,
+   "specifications": {
+    "material": "PE (plastic)"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [
+    "Blue"
+   ],
+   "packing": {
+    "per_pack": "100 pcs",
+    "per_carton": "2000 pcs"
+   },
+   "applications": [
+    "Hygiene",
+    "Hospitals / clinical",
+    "Food processing",
+    "Industries",
+    "Clean areas"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/apron-and-shoe-covers-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "specifications",
+     "note": "Website listed woven and non-woven types; catalogue and price list carry PE plastic only."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-polythene-aprons",
+   "name": "Polythene Aprons, Extra Long",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "W4"
+   ],
+   "catalogue_page": 7,
+   "specifications": {
+    "material": "Disposable polythene",
+    "length": "Long / extra long"
+   },
+   "sizes": [
+    "Long"
+   ],
+   "colours": [
+    "Blue"
+   ],
+   "packing": {
+    "per_carton": "1000 pcs"
+   },
+   "applications": [
+    "Hygiene",
+    "Hospitals / clinical",
+    "Food processing",
+    "Dispensing"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "UK",
+   "images": [
+    {
+     "path": "catalogue/images/apron-and-shoe-covers-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-respirators",
+   "name": "Respirators, Half Face",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "M5 (twin)",
+    "(single has no code)"
+   ],
+   "catalogue_page": 8,
+   "specifications": {
+    "types": [
+     "Single half face",
+     "Twin (double) half face"
+    ]
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "50 pcs"
+   },
+   "applications": [
+    "Chemical",
+    "Industries",
+    "Low toxic environment"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/respirator-twin-half-face-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "specifications",
+     "note": "No filter type or EN 140/EN 14387 rating; posts must not imply protection levels."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-dust-filter-mask",
+   "name": "Dust Filter Mask, Plastic",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "(no code)"
+   ],
+   "catalogue_page": 8,
+   "specifications": {},
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [
+    "Blue"
+   ],
+   "packing": {
+    "per_carton": "200 pcs"
+   },
+   "applications": [
+    "Chemical",
+    "Industries",
+    "Dust",
+    "Cleaning",
+    "Other non-toxic environments"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/dust-filter-plastic-mask-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "sku",
+     "note": "No product code on price list."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-dust-masks",
+   "name": "Dust Masks",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "M3 (yellow heavy)"
+   ],
+   "catalogue_page": 8,
+   "specifications": {
+    "grades": [
+     "Blue box, light gauge",
+     "Yellow box, heavy gauge"
+    ],
+    "label": "Disposable non-toxic dust masks"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_pack": "50 pcs"
+   },
+   "applications": [
+    "Hygiene",
+    "Industries",
+    "Food",
+    "Dust",
+    "Cleaning",
+    "Non-toxic environments",
+    "Handling"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/dust-mask-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "sku",
+     "note": "Only the yellow heavy-gauge box is on the price list."
+    },
+    {
+     "kind": "restriction",
+     "field": "copy",
+     "note": "Labelled for non-toxic dust only; never imply FFP or N95 protection."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-goggles",
+   "name": "Eye Protection Goggles",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "M7 (anti-mist)",
+    "(normal has no code)"
+   ],
+   "catalogue_page": 9,
+   "specifications": {
+    "types": [
+     "Safety goggles (normal)",
+     "Anti-mist safety goggles"
+    ]
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_carton": "100 pcs"
+   },
+   "applications": [
+    "Hygiene",
+    "Clinical",
+    "Food handling",
+    "Industries",
+    "Toxic and non-toxic environments"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/safety-goggles-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-ear-muffs",
+   "name": "Ear Muffs",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "W6"
+   ],
+   "catalogue_page": 9,
+   "specifications": {},
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [
+    "Red (photo)"
+   ],
+   "packing": {
+    "per_carton": "50 pcs"
+   },
+   "applications": [
+    "Industries"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/ear-muff-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "specifications",
+     "note": "No SNR/dB rating stated."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-ear-plugs",
+   "name": "Ear Plugs with Case",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "(no code)"
+   ],
+   "catalogue_page": 9,
+   "specifications": {
+    "case": "Sterile case (price list)"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {
+    "per_pack": "50 pcs"
+   },
+   "applications": [
+    "Industries"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/ear-plugs-case.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/ear-plugs-model.png",
+     "role": "lifestyle"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "specifications",
+     "note": "No SNR/dB rating stated."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-hi-vis-vest",
+   "name": "High Visibility Vest, 3M 2-Band Reflective Tape",
+   "brand": "HealthCare",
+   "category": "Safety gear",
+   "skus": [
+    "W7"
+   ],
+   "catalogue_page": null,
+   "specifications": {
+    "tape": "3M, 2 band reflective"
+   },
+   "sizes": [],
+   "colours": [],
+   "packing": {
+    "per_pack": "1 pc"
+   },
+   "applications": [],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [],
+   "website_url": null,
+   "in_catalogue": false,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "catalogue",
+     "note": "On price list only; no photo, colour or sizes. Uses the 3M name; confirm the tape is genuine 3M before saying so."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-crepe-bandage",
+   "name": "Crepe Bandage",
+   "brand": "HealthCare",
+   "category": "Bandages & dressings",
+   "skus": [
+    "S2A",
+    "S2C",
+    "S2D"
+   ],
+   "catalogue_page": 10,
+   "specifications": {
+    "material": "100% cotton (website)"
+   },
+   "sizes": [
+    "2 in (5 cm x 4.5 m)",
+    "4 in (10 cm x 4.5 m)",
+    "6 in (15 cm x 4.5 m)"
+   ],
+   "colours": [],
+   "packing": {
+    "S2A": "80 dz/ctn",
+    "S2C": "40 dz/ctn",
+    "S2D": "20 dz/ctn"
+   },
+   "applications": [
+    "Hospitals / clinical"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/crepe-bandage-pack-1.png",
+     "role": "packaging"
+    },
+    {
+     "path": "catalogue/images/crepe-bandage-pack-2.png",
+     "role": "packaging"
+    },
+    {
+     "path": "catalogue/images/crepe-bandage-pack-3.png",
+     "role": "packaging"
+    },
+    {
+     "path": "catalogue/images/crepe-bandage-roll.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-gauze-swabs",
+   "name": "Sterile Gauze Swabs",
+   "brand": "HealthCare",
+   "category": "Bandages & dressings",
+   "skus": [
+    "S4"
+   ],
+   "catalogue_page": 10,
+   "specifications": {
+    "material": "100% cotton",
+    "ply": 12,
+    "mesh": "19 x 15",
+    "size_folded": "10 x 10 cm",
+    "size_open": "30 x 40 cm",
+    "sterile": true,
+    "standard": "Type VIII as per KS08-639",
+    "manufacture": "Made under licence in China for HealthCare Direct (K) Ltd"
+   },
+   "sizes": [
+    "10 x 10 cm"
+   ],
+   "colours": [
+    "White"
+   ],
+   "packing": {
+    "per_pack": "5 pcs",
+    "per_carton": "24 boxes"
+   },
+   "applications": [
+    "Hospitals / clinical"
+   ],
+   "certifications_claimed": [
+    {
+     "claim": "Type VIII per KS08-639",
+     "where": "catalogue page 10 pack text"
+    }
+   ],
+   "certifications_verified": [],
+   "country_of_origin": "China",
+   "images": [
+    {
+     "path": "catalogue/images/gauze-swabs.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-thermometer-ir",
+   "name": "Infra-red Thermometer",
+   "brand": "HealthCare",
+   "category": "Thermometers",
+   "skus": [],
+   "catalogue_page": 10,
+   "specifications": {
+    "type": "Non-contact infra-red"
+   },
+   "sizes": [
+    "Standard"
+   ],
+   "colours": [],
+   "packing": {},
+   "applications": [
+    "Hospitals / clinical",
+    "Homes",
+    "Work places",
+    "Industries"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [
+    {
+     "path": "catalogue/images/infrared-thermometer.png",
+     "role": "product_photo"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "sku",
+     "note": "In catalogue but not on the October 2026 price list. Confirm it is still sold."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    }
+   ]
+  },
+  {
+   "id": "hc-rubber-bands",
+   "name": "HealthCare Rubber Bands",
+   "brand": "HealthCare",
+   "category": "Rubber bands",
+   "skus": [
+    "R1A",
+    "R1B"
+   ],
+   "catalogue_page": 10,
+   "specifications": {
+    "grades": {
+     "R1A": "70% quality, sizes 14, 16, 18",
+     "R1B": "100% quality, sizes 14, 16, 18, 32/16"
+    },
+    "pack": "25 kg PP sack"
+   },
+   "sizes": [
+    "14 in",
+    "16 in",
+    "18 in",
+    "32/16"
+   ],
+   "colours": [
+    "Natural (all sizes)",
+    "Blue (size 16)"
+   ],
+   "packing": {
+    "per_sack": "25 kg"
+   },
+   "applications": [
+    "Packing for flowers",
+    "Horticultural",
+    "Packaging industries",
+    "Banks"
+   ],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": "Thailand (sack label)",
+   "images": [
+    {
+     "path": "catalogue/images/rubber-bands-natural.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/rubber-bands-natural-2.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/rubber-bands-blue.png",
+     "role": "product_photo"
+    },
+    {
+     "path": "catalogue/images/rubber-bands-25kg-sack.png",
+     "role": "packaging"
+    }
+   ],
+   "website_url": null,
+   "in_catalogue": true,
+   "status": "needs_review",
+   "flags": [
+    {
+     "kind": "missing",
+     "field": "specifications",
+     "note": "What '70%' and '100%' quality mean (rubber content?) is not explained; needed before flower-farm posts compare grades."
+    },
+    {
+     "kind": "inconsistent",
+     "field": "sizes",
+     "note": "Sizes written as inches in catalogue (14\", 16\", 18\") but as bare numbers on price list; confirm unit."
+    }
+   ],
+   "sources": [
+    {
+     "kind": "catalogue",
+     "title": "Product Catalogue 2026, HealthCare Direct (K) Ltd",
+     "version": "1.1, 7 Jun 2025",
+     "file": "uploads (Catalogue 2026 - Healthcare Direct K Limited.pdf)"
+    },
+    {
+     "kind": "price_list",
+     "title": "PRICE LIST 2026 October",
+     "effective": "2026-10-01",
+     "file": "uploads (PRICE LIST 2026 October.xls)",
+     "visibility": "internal",
+     "note": "Item codes and pack sizes only; prices are internal and not in this file."
+    }
+   ]
+  },
+  {
+   "id": "hc-pvc-gauntlet",
+   "name": "PVC Double Dip Gauntlet",
+   "brand": "HandCare",
+   "category": "Gloves > Industrial & workman gloves",
+   "skus": [],
+   "catalogue_page": null,
+   "specifications": {},
+   "sizes": [],
+   "colours": [],
+   "packing": {},
+   "applications": [],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [],
+   "website_url": "https://healthcaredirect.co/handcare-industrial-workman-gloves/",
+   "in_catalogue": false,
+   "status": "likely_discontinued",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "status",
+     "note": "On the website only; not in the 2026 catalogue or price list. Treat as discontinued unless confirmed."
+    }
+   ],
+   "sources": []
+  },
+  {
+   "id": "hc-nitrile-exam-powdered",
+   "name": "Nitrile Examination Gloves, Powdered",
+   "brand": "HandCare",
+   "category": "Gloves > Medical disposable gloves",
+   "skus": [],
+   "catalogue_page": null,
+   "specifications": {},
+   "sizes": [],
+   "colours": [],
+   "packing": {},
+   "applications": [],
+   "certifications_claimed": [],
+   "certifications_verified": [],
+   "country_of_origin": null,
+   "images": [],
+   "website_url": "https://healthcaredirect.co/handcare-disposable-gloves/",
+   "in_catalogue": false,
+   "status": "likely_discontinued",
+   "flags": [
+    {
+     "kind": "outdated",
+     "field": "status",
+     "note": "On the website and in older photos; not in the 2026 catalogue or price list. Treat as discontinued unless confirmed."
+    }
+   ],
+   "sources": []
+  }
+ ],
+ "flags": [
+  {
+   "kind": "restriction",
+   "area": "pricing",
+   "note": "Prices come from the October 2026 price list and are internal only. Never show prices in posts, captions, alt text or hashtags."
+  },
+  {
+   "kind": "inconsistent",
+   "area": "contacts",
+   "note": "Landline differs: website (020) 856 6670 vs catalogue and price list (020) 356 6670. Catalogue wins; fix the website."
+  },
+  {
+   "kind": "missing",
+   "area": "logos",
+   "note": "No standalone logo files; the logo is vector inside the catalogue PDF. Request SVG/AI/EPS for the parent, HandCare and HealthCare marks."
+  },
+  {
+   "kind": "missing",
+   "area": "sku",
+   "note": "Several items have no code: XL adult diapers, single half-face respirator, normal goggles, blue dust mask, plastic filter mask, ear plugs, thermometer; Topaz and cold room Topaz share G8."
+  },
+  {
+   "kind": "unverifiable",
+   "area": "certifications",
+   "note": "All certification marks (ISO, CE, MDR, TGA, FDA, CGSB) are from packaging artwork; certificates still needed before use in copy."
+  },
+  {
+   "kind": "outdated",
+   "area": "website",
+   "note": "Website range is out of date vs the catalogue: missing safety gear, thermometer, rubber band and diaper details; lists PVC gauntlet and woven shoe covers no longer sold; wrong AQL and item counts."
+  },
+  {
+   "kind": "outdated",
+   "area": "security",
+   "note": "Live website fails browser certificate checks (seen 12 Dec 2026)."
+  },
+  {
+   "kind": "missing",
+   "area": "social",
+   "note": "No Instagram account linked."
+  },
+  {
+   "kind": "unverifiable",
+   "area": "claims",
+   "note": "Use award facts exactly as stated (KPMG/Nation Top 100, 2022 No. 1 in two categories); avoid 'market leader' superlatives."
+  },
+  {
+   "kind": "unverifiable",
+   "area": "clients",
+   "note": "Client logos and testimonials on the website need permission before use."
+  }
+ ],
+ "note": "Copy of /mnt/project-files/catalogue/hcd-catalogue.json (catalogue thread, 2026-12-14) with all pricing and VAT removed. Prices are internal only and never enter the content engine."
+}

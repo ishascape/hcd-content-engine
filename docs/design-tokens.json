@@ -1,0 +1,34 @@
+{
+  "_source": "Figma: https://www.figma.com/design/snhCvuTIfiVxR6TrfJJPMw (pages Foundations, Components, App screens, Ad templates)",
+  "_notes": "Parent brand colours follow the logo (navy/red/cyan). HealthCare and HandCare brand colours are provisional until official logos are supplied. Logos in Figma are placeholders.",
+  "fonts": { "app": "Geist", "mono": "IBM Plex Mono", "adSans": "Plus Jakarta Sans", "adSerif": "Instrument Serif" },
+  "app": {
+    "bg": { "canvas": "#F5F6F3", "surface": "#FFFFFF", "subtle": "#EEF0EC", "inverse": "#0E1A1F" },
+    "border": { "default": "#E2E5E0", "strong": "#C9CEC7" },
+    "text": { "primary": "#0E1A1F", "secondary": "#56625F", "tertiary": "#8A9491", "inverse": "#FFFFFF" },
+    "accent": { "default": "#0B6E69", "subtle": "#E3F1EF" },
+    "status": { "draft": "#8A9491", "generating": "#7C5CFA", "ready_for_review": "#C98A0B", "changes_requested": "#D9622B", "approved": "#178A4E", "scheduled": "#2563EB", "published": "#0E1A1F", "failed": "#D92D20", "archived": "#8A9491" },
+    "statusBadgeBackground": "status colour mixed 12% over white",
+    "radius": { "sm": 6, "md": 10, "lg": 14, "xl": 20, "full": 999 },
+    "space": { "1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48 },
+    "type": { "display": [32, 38, "SemiBold", -0.8], "title": [22, 28, "SemiBold", -0.4], "heading": [16, 22, "SemiBold", -0.2], "body": [14, 20, "Regular"], "small": [12, 16, "Regular"], "mono": [11, 14, "Medium", 0.4] },
+    "layout": { "sidebarWidth": 248, "screen": [1440, 960] }
+  },
+  "brand": {
+    "healthcare-direct": { "primary": "#2C2C7E", "deep": "#1B1B55", "tint": "#ECECF7", "accent": "#CD2122", "onPrimary": "#FFFFFF", "ink": "#15153D", "paper": "#F7F7FB", "logoCyan": "#23BEF4" },
+    "healthcare":        { "primary": "#0B8DC9", "deep": "#08557F", "tint": "#E4F6FD", "accent": "#2C2C7E", "onPrimary": "#FFFFFF", "ink": "#0A2238", "paper": "#F4FAFD" },
+    "handcare":          { "primary": "#0E7C61", "deep": "#08523F", "tint": "#E2F4EC", "accent": "#F2B632", "onPrimary": "#FFFFFF", "ink": "#0B2620", "paper": "#F4F7F2" }
+  },
+  "adTemplates": {
+    "sizes": { "ig_portrait": [1080, 1350], "ig_square": [1080, 1080], "ig_story": [1080, 1920], "fb_landscape": [1200, 630] },
+    "storySafeZone": { "top": 250, "bottom": 340 },
+    "margins": { "default": 80, "landscape": 56 },
+    "concepts": {
+      "A_clinical_hero": "paper bg, tint stage circle, real product cut-out (multiply), eyebrow + ExtraBold headline + spec chips bound to library fields, primary CTA bar with contact",
+      "B_industrial_spec": "ink bg, product photo with ink gradient blend, accent rule, headline, numbered approved selling points, accent pill CTA",
+      "C_editorial_company": "full-bleed lifestyle photo with deep-colour scrim, Instrument Serif headline with italic emphasis, factual company line, contact row",
+      "D_industry_campaign": "split: generated sector scene + primary panel, accent sector tag on the seam, white product callouts with library thumbnails, accent text CTA"
+    },
+    "slotRule": "Text in {braces} binds to confirmed product-library fields; empty slots fail QA."
+  }
+}
