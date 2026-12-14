@@ -50,7 +50,7 @@ Sources:
 
 ## Website import
 
-`/api/products/import` fetches the category pages of healthcaredirect.co, parses product names, features and specifications, and upserts them as *Needs review*. Confirmed products are never overwritten; differences are flagged as *outdated*. If the site cannot be read (it currently fails TLS), the archived catalogue in `seed/hcd-catalogue.json` is re-applied. CSV import uses the columns listed in `src/lib/ingest/csv.ts`.
+`/api/products/import` fetches the category pages of healthcaredirect.co, parses product names, features and specifications, and upserts them as *Needs review*. Confirmed products are never overwritten; differences are flagged as *outdated*. If the site cannot be read (it currently fails TLS), the 2026 catalogue in `seed/hcd-catalogue.json` is re-applied. Website imports never read prices. CSV import uses the columns listed in `src/lib/ingest/csv.ts`; a price column is ignored.
 
 ## Cron
 

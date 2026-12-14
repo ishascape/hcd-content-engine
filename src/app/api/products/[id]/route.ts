@@ -5,7 +5,7 @@ import { computeFlags } from "@/lib/products";
 import { audit } from "@/lib/workflow/audit";
 import type { Product } from "@/lib/types";
 
-const EDITABLE: (keyof Product)[] = ["name", "sku", "brand", "category", "description", "specifications", "features", "applications", "targetIndustries", "certifications", "price", "availability", "productUrl", "tags", "primaryImageAssetId", "approvedSellingPoints"];
+const EDITABLE: (keyof Product)[] = ["name", "sku", "brand", "category", "description", "specifications", "features", "applications", "targetIndustries", "certifications", "availability", "productUrl", "tags", "primaryImageAssetId", "approvedSellingPoints"];
 
 export async function GET(_req: Request, { params }: { params: Promise<{ id: string }> }) {
   return handle(async () => {

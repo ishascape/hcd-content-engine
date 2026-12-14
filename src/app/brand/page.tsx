@@ -10,6 +10,6 @@ export default async function BrandPage() {
   const lp = await learnedPreferences(store);
   const learned = lp.style || lp.layout ? [lp.style && `${STYLE_LABEL[lp.style]} style`, lp.layout && `${LAYOUT_LABEL[lp.layout]} layout`].filter(Boolean).join(", ") : "not enough approvals yet";
   const order = ["parent", "healthcare", "handcare"];
-  const references = assets.filter((a) => a.kind === "reference_design" || a.kind === "document" || a.kind === "previous_post").map((a) => ({ id: a.id, name: a.originalName, isImage: a.mimeType.startsWith("image/") }));
+  const references = assets.filter((a) => a.kind === "reference_design" || a.kind === "document" || a.kind === "previous_post" || (a.kind === "logo" && a.tags.includes("from catalogue"))).map((a) => ({ id: a.id, name: a.originalName, isImage: a.mimeType.startsWith("image/") }));
   return <BrandKit company={company} brands={brands.sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key))} references={references} preferences={preferences} learned={learned} canEdit={!!user && can(user, "brand.edit")} />;
 }

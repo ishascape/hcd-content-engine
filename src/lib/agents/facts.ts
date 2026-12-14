@@ -16,7 +16,6 @@ export interface ProductFacts {
   applications: string[];
   industries: string[];
   certifications: string[];
-  price: string | null;
   availability: string | null;
   productUrl: string | null;
 }
@@ -43,7 +42,6 @@ export function productFacts(p: Product): ProductFacts {
     applications: p.applications,
     industries: p.targetIndustries,
     certifications: p.certifications.filter((c) => c.verified).map((c) => c.name),
-    price: p.price ? `${p.price.currency} ${p.price.amount.toLocaleString("en-GB")} per ${p.price.unit}` : null,
     availability: p.availability === "unknown" ? null : p.availability.replace(/_/g, " "),
     productUrl: p.productUrl,
   };
@@ -71,7 +69,6 @@ export function factCorpus(facts: ProductFacts[]): string {
       ...f.applications,
       ...f.industries,
       ...f.certifications,
-      f.price ?? "",
       f.availability ?? "",
     ])
     .join(" \n ")

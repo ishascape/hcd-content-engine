@@ -34,14 +34,16 @@ export function parseCsv(text: string): string[][] {
   return rows.filter((r) => r.some((x) => x.trim()));
 }
 
-export const CSV_COLUMNS = ["name", "sku", "brand", "category", "description", "features", "selling_points", "applications", "target_industries", "specifications", "price_kes", "availability", "product_url"];
+export const CSV_COLUMNS = ["name", "sku", "brand", "category", "description", "features", "selling_points", "applications", "target_industries", "specifications", "availability", "product_url"];
 
 const split = (s: string | undefined) => (s ?? "").split(/[;|]/).map((x) => x.trim()).filter(Boolean);
 
 /**
  * Columns: name, sku, brand, category, description, features (; separated),
  * selling_points, applications, target_industries, specifications
- * ("Label: value; Label: value"), price_kes, availability, product_url.
+ * ("Label: value; Label: value"), availability, product_url.
+ * A price column, if present, is ignored: HealthCare Direct never publishes
+ * pricing, so prices are not stored in the content engine.
  */
 export function productsFromCsv(text: string): { products: NewProductInput[]; errors: string[] } {
   const rows = parseCsv(text);
@@ -58,7 +60,6 @@ export function productsFromCsv(text: string): { products: NewProductInput[]; er
       errors.push(`Row ${i + 2}: no name, skipped.`);
       return;
     }
-    const price = get("price_kes");
     const availability = (get("availability") ?? "").toLowerCase().replace(/\s+/g, "_");
     const apps = split(get("applications"));
     const industries = split(get("target_industries"));
@@ -77,7 +78,7 @@ export function productsFromCsv(text: string): { products: NewProductInput[]; er
         return { label: label.trim(), value: v.join(":").trim() };
       }),
       certifications: [],
-      price: price && !Number.isNaN(Number(price.replace(/,/g, ""))) ? { amount: Number(price.replace(/,/g, "")), currency: "KES", unit: "unit" } : null,
+      price: null,
       availability: (["in_stock", "limited", "out_of_stock"].includes(availability) ? availability : "unknown") as NewProductInput["availability"],
       productUrl: get("product_url") || null,
       sourceUrls: ["spreadsheet upload"],

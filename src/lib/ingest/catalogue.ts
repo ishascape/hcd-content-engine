@@ -1,35 +1,43 @@
 import type { BrandKey, FieldFlag, NewProductInput } from "./types";
 
-/** Shape of seed/hcd-catalogue.json (website audit output). */
+/**
+ * Shape of seed/hcd-catalogue.json: HealthCare Direct's 2026 catalogue with
+ * item codes and pack sizes from the October 2026 price list. Prices are kept
+ * out of this file and out of the content engine entirely. The website parser
+ * emits the same shape.
+ */
 export interface CatalogueProduct {
   id: string;
   name: string;
-  sku: string | null;
   brand: string;
   category: string;
-  description: string | null;
-  features: string[];
+  skus: string[];
+  catalogue_page?: number | null;
+  description?: string | null;
+  features?: string[];
   specifications: Record<string, unknown>;
   sizes?: string[];
   colours?: string[];
   packing?: Record<string, string>;
   applications: string[];
-  target_industries: string[];
-  certifications_claimed: string[];
+  target_industries?: string[];
+  certifications_claimed: ({ claim: string; where?: string } | string)[];
   certifications_verified: string[];
-  price_kes: number | null;
-  availability: string | null;
-  images: { url: string; role: string; match?: string; archived_copy?: boolean }[];
-  product_url: string | null;
-  source: { url: string; archived?: string; snapshot?: string };
+  country_of_origin?: string | null;
+  images: { path?: string; url?: string; role: string }[];
+  website_url?: string | null;
+  in_catalogue?: boolean;
   status: string;
   flags: { kind: string; field: string; note: string }[];
+  sources?: { kind: string; title?: string; version?: string }[];
 }
 
 export interface CatalogueFile {
   generated: string;
-  method: string;
+  method?: string;
+  note?: string;
   products: CatalogueProduct[];
+  flags?: { kind: string; area: string; note: string }[];
   site_flags?: { kind: string; area: string; note: string }[];
 }
 
@@ -81,42 +89,49 @@ export function suggestIndustries(texts: string[]): string[] {
   return [...out];
 }
 
+const claimText = (c: { claim: string; where?: string } | string) => (typeof c === "string" ? c : c.claim);
+
 export function mapCatalogueProduct(p: CatalogueProduct): NewProductInput {
   const specs = Object.entries(p.specifications ?? {}).map(([k, v]) => ({ label: humanise(k), value: specValue(v) }));
   if (p.sizes?.length) specs.push({ label: "Sizes", value: p.sizes.join(", ") });
   if (p.colours?.length) specs.push({ label: "Colours", value: p.colours.join(", ") });
   for (const [k, v] of Object.entries(p.packing ?? {})) specs.push({ label: `Packing (${k.replace(/_/g, " ")})`, value: v });
+  if (p.country_of_origin) specs.push({ label: "Country of origin", value: p.country_of_origin });
 
+  const fromCatalogue = p.in_catalogue !== false && Boolean(p.sources?.length);
+  const claims = p.certifications_claimed.map(claimText);
   const flags: FieldFlag[] = (p.flags ?? []).map((f) => ({ field: f.field, level: LEVEL[f.kind] ?? "unverified", message: f.note }));
-  flags.push({ field: "images", level: "missing", message: "Product photos were not archived. A labelled placeholder is attached until HCD supplies photography." });
-  if (!p.sku) flags.push({ field: "sku", level: "missing", message: "No SKU on the website." });
-  if (!p.description) flags.push({ field: "description", level: "missing", message: "No product description on the website." });
-  if (p.certifications_claimed.length && !p.certifications_verified.length)
-    flags.push({ field: "certifications", level: "unverified", message: `Website claims ${p.certifications_claimed.join(", ")}. Not usable in marketing until verified with documents.` });
-  const industries = p.target_industries.length ? p.target_industries : suggestIndustries([...p.applications, p.category, p.name]);
-  if (!p.target_industries.length && industries.length)
+  if (!p.skus.length) flags.push({ field: "sku", level: "missing", message: "No item code in the catalogue or price list." });
+  if (claims.length && !p.certifications_verified.length)
+    flags.push({ field: "certifications", level: "unverified", message: `${fromCatalogue ? "Packaging or catalogue shows" : "Website claims"} ${claims.join(", ")}. Not usable in marketing until checked against the certificate.` });
+  const industries = p.target_industries?.length ? p.target_industries : suggestIndustries([...p.applications, p.category, p.name]);
+  if (!p.target_industries?.length && industries.length)
     flags.push({ field: "targetIndustries", level: "unverified", message: "Target industries suggested from the listed applications. Confirm or edit." });
+  const source = p.sources?.find((s) => s.kind === "catalogue");
 
   return {
     name: p.name,
-    sku: p.sku,
+    sku: p.skus.length ? p.skus.join(" / ") : null,
     brand: brandKeyFrom(p.brand),
     category: p.category.split(">").pop()!.trim(),
-    description: p.description,
+    description: p.description ?? null,
     specifications: specs,
-    features: p.features,
+    features: p.features ?? [],
     approvedSellingPoints: [],
     applications: p.applications,
     targetIndustries: industries,
     certifications: [
       ...p.certifications_verified.map((c) => ({ name: c, verified: true })),
-      ...p.certifications_claimed.filter((c) => !p.certifications_verified.includes(c)).map((c) => ({ name: c, verified: false, evidence: "Claimed on website, no certificate found" })),
+      ...p.certifications_claimed
+        .filter((c) => !p.certifications_verified.includes(claimText(c)))
+        .map((c) => ({ name: claimText(c), verified: false, evidence: typeof c === "string" ? "Claimed, certificate not attached" : `Shown on ${c.where ?? "packaging"}; certificate not attached` })),
     ],
-    price: p.price_kes != null ? { amount: p.price_kes, currency: "KES", unit: "unit" } : null,
+    // Prices are internal: never imported into the content engine.
+    price: null,
     availability: "unknown",
-    productUrl: p.product_url,
-    sourceUrls: [p.source.url, p.source.archived, ...p.images.map((i) => i.url)].filter(Boolean) as string[],
-    source: "website",
+    productUrl: p.website_url ?? null,
+    sourceUrls: [source ? `${source.title}${source.version ? ` (${source.version})` : ""}${p.catalogue_page ? `, p.${p.catalogue_page}` : ""}` : null, p.website_url, ...p.images.map((i) => i.url)].filter(Boolean) as string[],
+    source: fromCatalogue ? "document" : "website",
     flags,
     externalId: p.id,
     tags: [p.category.split(">").pop()!.trim().toLowerCase(), ...(p.sizes ?? []).map((s) => `size ${s}`)],

@@ -24,7 +24,7 @@ export async function POST(req: Request) {
     const input: NewProductInput = {
       name: b.name.trim(), sku: b.sku ?? null, brand: b.brand ?? "parent", category: b.category ?? "Uncategorised", description: b.description ?? null,
       specifications: b.specifications ?? [], features: b.features ?? [], approvedSellingPoints: [], applications: b.applications ?? [], targetIndustries: b.targetIndustries ?? [],
-      certifications: (b.certifications ?? []).map((c) => ({ ...c, verified: false })), price: b.price ?? null, availability: b.availability ?? "unknown",
+      certifications: (b.certifications ?? []).map((c) => ({ ...c, verified: false })), price: null /* pricing is internal to HCD and never stored here */, availability: b.availability ?? "unknown",
       productUrl: b.productUrl ?? null, sourceUrls: [], source: "manual", flags: [], tags: b.tags ?? [],
     };
     const p = await createProductWithPlaceholder(store, input, brands.find((x) => x.key === input.brand));

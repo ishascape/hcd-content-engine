@@ -13,7 +13,7 @@ import type { TextLayer } from "@/lib/types";
 const gloves: ProductFacts = {
   id: "p1", name: "HandCare Nitrile Examination Gloves", shortName: "Nitrile Examination Gloves", brand: "handcare", category: "Medical disposables",
   description: null, claims: ["Latex free", "Ambidextrous"], specifications: [{ label: "Sizes", value: "S, M, L" }], applications: ["Hospitals"], industries: ["Healthcare"],
-  certifications: [], price: null, availability: null, productUrl: null,
+  certifications: [], availability: null, productUrl: null,
 };
 const codes = (text: string, sensitive = false) => checkClaims([{ where: "Caption", text }], [gloves], { sensitive }).filter((i) => i.severity === "blocker").map((i) => i.code);
 
@@ -102,5 +102,11 @@ describe("background removal", () => {
     const photo = await sharp(noise, { raw: { width: 300, height: 300, channels: 3 } }).jpeg().toBuffer();
     const r = await new LocalBackgroundRemoval().removeBackground(photo);
     expect(r.outcome).toBe("kept");
+  });
+});
+
+describe("claim guard: sterility wording", () => {
+  it("does not treat 'non-sterile' as a sterility claim", () => {
+    expect(codes("Non-sterile, AQL 1.5 examination gloves")).toEqual([]);
   });
 });

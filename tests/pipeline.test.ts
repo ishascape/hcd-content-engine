@@ -34,7 +34,7 @@ describe("definition-of-success workflow (demo mode)", () => {
   });
 
   it("refuses to generate from unconfirmed products", async () => {
-    const nitrile = (await store.list("products")).find((p) => p.name.startsWith("Nitrile Examination Gloves – Powder-free"))!;
+    const nitrile = (await store.list("products")).find((p) => p.externalId === "hc-nitrile-exam-powderfree")!;
     const job = await createJob(store, "generate_brief", {});
     await runGeneration(store, job.id, { conversationId: null, brief: "Create a post", productIds: [nitrile.id], audience: null, platforms: ["instagram"], formats: ["ig_portrait"], style: "auto", actor: "test" });
     expect((await store.get("jobs", job.id))!.status).toBe("failed");
@@ -42,7 +42,7 @@ describe("definition-of-success workflow (demo mode)", () => {
 
   it("generates five distinct posts, approves, revises, re-approves, schedules and publishes", async () => {
     const products = await store.list("products");
-    const nitrile = products.find((p) => p.name.startsWith("Nitrile Examination Gloves – Powder-free"))!;
+    const nitrile = products.find((p) => p.externalId === "hc-nitrile-exam-powderfree")!;
     await confirm(nitrile.id);
     const conv = await store.insert("conversations", { title: "Test", productIds: [nitrile.id], audience: null, platforms: ["instagram", "facebook"], formats: ["ig_portrait", "fb_landscape"], style: "auto", messages: [], campaignId: null });
     const job = await createJob(store, "generate_brief", {});
@@ -108,8 +108,8 @@ describe("definition-of-success workflow (demo mode)", () => {
 
   it("creates variations and swaps products while keeping the layout", async () => {
     const products = await store.list("products");
-    const a = products.find((p) => p.name.startsWith("Latex Examination Gloves – Powder-free"))!;
-    const b = products.find((p) => p.name.startsWith("Nitrile Industrial Gloves"))!;
+    const a = products.find((p) => p.externalId === "hc-latex-exam-powderfree")!;
+    const b = products.find((p) => p.externalId === "hc-nitrile-industrial-gloves")!;
     await confirm(a.id);
     await confirm(b.id);
     const job = await createJob(store, "generate_brief", {});

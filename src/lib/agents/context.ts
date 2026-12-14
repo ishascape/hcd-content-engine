@@ -49,5 +49,5 @@ export const SAFETY_RULES = `Non-negotiable rules:
 - Certifications may be mentioned only if listed under "certifications" (these are verified). Claimed-but-unverified certifications are not provided and must not be implied.
 - No health-outcome or infection-prevention claims. No fear-based messaging. Keep continence products (adult diapers) dignified and respectful.
 - No superlatives such as "best", "leading", "No. 1" or "cheapest".
-- British English spelling. Write for Kenyan and East African business buyers.
+- British English spelling. Write for Kenyan business buyers.
 - Never claim content is legally or medically compliant.`;

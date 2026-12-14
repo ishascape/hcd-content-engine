@@ -1,5 +1,5 @@
 {
- "source": "Photos supplied by HealthCare Direct, labelled 2026-12. Real photos, not yet reviewed.",
+ "source": "Photos supplied by HealthCare Direct, labelled 2026-12 and matched to the 2026 catalogue. Real photos, not yet reviewed.",
  "photos": [
   {
    "file": "handcare-industrial-rubber-glove-110g.jpg",
@@ -7,7 +7,7 @@
    "product": "Industrial rubber glove, 110 g (black)",
    "shot_type": "studio cut-out",
    "variant": "110 g, wrist length",
-   "notes": "Weight from filename; confirm it is the Heavy Weight industrial glove range",
+   "notes": "Weight from filename; confirm it is the Heavy Weight industrial glove range 2026: 110g, 14\", XL, double face (ref G17).",
    "use_in_ads": true
   },
   {
@@ -16,7 +16,7 @@
    "product": "Industrial rubber gauntlet, 250 g (black, orange cuff)",
    "shot_type": "studio cut-out",
    "variant": "250 g, gauntlet",
-   "notes": null,
+   "notes": "2026: 250g, 16\", XL, double face (ref G18).",
    "use_in_ads": true
   },
   {
@@ -25,16 +25,7 @@
    "product": "Industrial rubber gauntlet, 300 g (black, orange cuff)",
    "shot_type": "studio cut-out",
    "variant": "300 g, gauntlet",
-   "notes": null,
-   "use_in_ads": true
-  },
-  {
-   "file": "handcare-pvc-double-dip-gauntlet-16in.jpg",
-   "catalogue_id": "hc-pvc-gauntlet",
-   "product": "PVC double dip gauntlet, 16 inch (green)",
-   "shot_type": "studio cut-out",
-   "variant": "16 inch",
-   "notes": "Printed 'Handcare Double Dip 16\" PVC Gloves'",
+   "notes": "2026: 300g, 18\", XL, double face (ref G19).",
    "use_in_ads": true
   },
   {
@@ -97,24 +88,6 @@
    "product": "Household glove (pink)",
    "shot_type": "studio cut-out",
    "variant": "pink",
-   "notes": null,
-   "use_in_ads": true
-  },
-  {
-   "file": "handcare-nitrile-exam-powdered-box-front.jpg",
-   "catalogue_id": "hc-nitrile-exam-powdered",
-   "product": "Nitrile examination gloves, powdered: box front",
-   "shot_type": "packaging front",
-   "variant": "pink box",
-   "notes": null,
-   "use_in_ads": true
-  },
-  {
-   "file": "handcare-nitrile-exam-powdered-box-side-m.jpg",
-   "catalogue_id": "hc-nitrile-exam-powdered",
-   "product": "Nitrile examination gloves: box side, size M",
-   "shot_type": "packaging side",
-   "variant": "size M, 100 gloves",
    "notes": null,
    "use_in_ads": true
   },
@@ -313,7 +286,7 @@
    "product": "Sterile medical shoe covers, non-woven: pack",
    "shot_type": "packaging front",
    "variant": "white/blue",
-   "notes": null,
+   "notes": "2026 catalogue lists PE shoe covers only; confirm non-woven is still sold.",
    "use_in_ads": true
   },
   {
@@ -403,7 +376,7 @@
    "product": "First aid kit, PSV compliant (25 items)",
    "shot_type": "packaging front",
    "variant": "PSV case",
-   "notes": "Catalogue lists it as General Purpose; label says PSV compliant, confirm",
+   "notes": "Catalogue lists it as General Purpose; label says PSV compliant, confirm Matches the 2026 Wall Mountable Medium / PSV compliant kit (ref F2, 25 items).",
    "use_in_ads": true
   },
   {
@@ -412,6 +385,141 @@
    "product": "First aid kit, occupational (wall unit)",
    "shot_type": "packaging front",
    "variant": "wall box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-mask-on-model.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Disposable dust mask, worn",
+   "shot_type": "on-model",
+   "variant": "white moulded",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-masks-box-front.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Dust masks, box of 50",
+   "shot_type": "packaging front",
+   "variant": "yellow box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-filter-mask-grade-a-box-yellow.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Disposable non-toxic dust & filter mask, Grade A, box of 50",
+   "shot_type": "packaging front",
+   "variant": "yellow box",
+   "notes": "Yellow box = heavy gauge in the 2026 catalogue.",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-conformity-filter-mask-grade-a-box.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Disposable non-toxic conformity & filter mask, Grade A, box of 50",
+   "shot_type": "packaging front",
+   "variant": "white box",
+   "notes": "Confirm whether this is the blue box light gauge mask.",
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-mask-box-back-features.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Dust mask box back: features diagram",
+   "shot_type": "packaging back",
+   "variant": "white box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-dust-mask-box-back-instructions.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "Dust mask box back: fitting instructions and uses",
+   "shot_type": "packaging back",
+   "variant": "white box",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "healthcare-n95-dust-mask-box-front.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "N95 dust masks, box of 20",
+   "shot_type": "packaging front",
+   "variant": "yellow/black box",
+   "notes": "N95 is a regulated rating: verify certification before claiming it N95 is not in the 2026 catalogue or price list, and N95 is a regulated rating. Do not use until certification is confirmed. N95 printed on box: regulated rating, do not claim. Not used in designs.",
+   "use_in_ads": false
+  },
+  {
+   "file": "healthcare-n95-dust-mask-box-back.jpg",
+   "catalogue_id": "hc-dust-masks",
+   "product": "N95 dust masks: box back, use instructions",
+   "shot_type": "packaging back",
+   "variant": "",
+   "notes": "N95 is not in the 2026 catalogue or price list, and N95 is a regulated rating. Do not use until certification is confirmed. N95 printed on box: regulated rating, do not claim. Not used in designs.",
+   "use_in_ads": false
+  },
+  {
+   "file": "twin-cartridge-respirator-on-model.jpg",
+   "catalogue_id": "hc-respirators",
+   "product": "Twin cartridge half-face respirator, worn",
+   "shot_type": "on-model",
+   "variant": "black, yellow filters",
+   "notes": "2026: twin half face respirator.",
+   "use_in_ads": true
+  },
+  {
+   "file": "half-mask-dust-respirator-on-model.jpg",
+   "catalogue_id": "hc-dust-filter-mask",
+   "product": "Half mask dust respirator (blue), worn",
+   "shot_type": "on-model",
+   "variant": "blue frame",
+   "notes": "Looks like the 2026 Dust Filter plastic mask (blue); confirm.",
+   "use_in_ads": true
+  },
+  {
+   "file": "safety-goggles-on-model.jpg",
+   "catalogue_id": "hc-goggles",
+   "product": "Safety goggles, worn",
+   "shot_type": "on-model",
+   "variant": "clear, three-quarter view",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "safety-goggles-on-model-02.jpg",
+   "catalogue_id": "hc-goggles",
+   "product": "Safety goggles, worn",
+   "shot_type": "on-model",
+   "variant": "clear, front view",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "ear-muffs-on-model-front.jpg",
+   "catalogue_id": "hc-ear-muffs",
+   "product": "Ear muffs, worn",
+   "shot_type": "on-model",
+   "variant": "red, front view",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "ear-muffs-on-model-side.jpg",
+   "catalogue_id": "hc-ear-muffs",
+   "product": "Ear muffs, worn",
+   "shot_type": "on-model",
+   "variant": "red, side profile",
+   "notes": null,
+   "use_in_ads": true
+  },
+  {
+   "file": "corded-ear-plugs-on-model.jpg",
+   "catalogue_id": "hc-ear-plugs",
+   "product": "Corded ear plugs, worn",
+   "shot_type": "on-model",
+   "variant": "orange cord",
    "notes": null,
    "use_in_ads": true
   }

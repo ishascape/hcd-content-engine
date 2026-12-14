@@ -17,7 +17,7 @@ export function ProductEditor({ product, images, canConfirm }: { product: Produc
     name: product.name, sku: product.sku ?? "", brand: product.brand, category: product.category, description: product.description ?? "",
     features: product.features.join("\n"), applications: product.applications.join("\n"), targetIndustries: product.targetIndustries.join("\n"),
     specifications: product.specifications.map((s) => `${s.label}: ${s.value}`).join("\n"), certifications: product.certifications.map((c) => c.name).join("\n"),
-    price: product.price ? String(product.price.amount) : "", priceUnit: product.price?.unit ?? "box", availability: product.availability, productUrl: product.productUrl ?? "", tags: product.tags.join(", "),
+    availability: product.availability, productUrl: product.productUrl ?? "", tags: product.tags.join(", "),
   });
   const [points, setPoints] = useState<string[]>(product.approvedSellingPoints.length ? product.approvedSellingPoints : []);
   const [extra, setExtra] = useState("");
@@ -36,7 +36,7 @@ export function ProductEditor({ product, images, canConfirm }: { product: Produc
     await api(`/api/products/${product.id}`, { method: "PATCH", body: {
       name: f.name, sku: f.sku || null, brand: f.brand, category: f.category, description: f.description || null, features: lines(f.features), applications: lines(f.applications), targetIndustries: lines(f.targetIndustries),
       specifications: lines(f.specifications).map((l) => { const i = l.indexOf(":"); return i > 0 ? { label: l.slice(0, i).trim(), value: l.slice(i + 1).trim() } : { label: "Note", value: l }; }),
-      certifications: lines(f.certifications).map((name) => ({ name, verified: false })), price: f.price ? { amount: Number(f.price), currency: "KES", unit: f.priceUnit } : null,
+      certifications: lines(f.certifications).map((name) => ({ name, verified: false })),
       availability: f.availability, productUrl: f.productUrl || null, tags: f.tags.split(",").map((t) => t.trim()).filter(Boolean),
     } });
     return product.status === "confirmed" ? "Saved. Because facts changed, the product needs confirming again before it is used in new content." : "Saved.";
@@ -106,8 +106,6 @@ export function ProductEditor({ product, images, canConfirm }: { product: Produc
             <div><Label>Brand</Label><Select value={f.brand} onChange={set("brand")}><option value="handcare">HandCare</option><option value="healthcare">HealthCare</option><option value="parent">HealthCare Direct</option></Select></div>
             <div><Label>Category</Label><Input value={f.category} onChange={set("category")} /></div>
             <div><Label>Availability</Label><Select value={f.availability} onChange={set("availability")}><option value="unknown">Unknown (not mentioned in content)</option><option value="in_stock">In stock</option><option value="limited">Limited</option><option value="out_of_stock">Out of stock</option></Select></div>
-            <div><Label>Price (KES, optional)</Label><Input type="number" value={f.price} onChange={set("price")} placeholder="Not published" /></div>
-            <div><Label>Per</Label><Input value={f.priceUnit} onChange={set("priceUnit")} /></div>
             <div className="col-span-2"><Label>Description</Label><Textarea rows={3} value={f.description} onChange={set("description")} /></div>
             <div><Label>Features (one per line)</Label><Textarea rows={6} value={f.features} onChange={set("features")} /></div>
             <div><Label>Specifications (Label: value)</Label><Textarea rows={6} value={f.specifications} onChange={set("specifications")} /></div>

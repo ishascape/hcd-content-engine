@@ -35,7 +35,7 @@ Copy `.env.example` to `.env.local` to turn integrations on. `npm run seed:reset
 
 ## Safeguards built in
 
-- Only **confirmed** products can be used, and only the selling points and **verified** certifications a person approved can appear as claims. A rule-based claim guard checks every headline, caption and text layer, even in Claude mode, and blocks invented certifications, standards, sterility, clinical or health-outcome claims, superlatives, prices and availability.
+- Only **confirmed** products can be used, and only the selling points and **verified** certifications a person approved can appear as claims. A rule-based claim guard checks every headline, caption and text layer, even in Claude mode, and blocks invented certifications, standards, sterility, clinical or health-outcome claims, superlatives, any price or price wording, and availability.
 - Product photos are composited, never generated or redrawn, and always keep their aspect ratio. AI is used only for backgrounds.
 - Nothing publishes without a person approving that exact version. Editing invalidates approval. Publishing is idempotent per post, version and platform.
 - Simulated AI and publishing are labelled as such everywhere. Quality checks never claim legal or medical compliance.
@@ -62,4 +62,8 @@ Copy `.env.example` to `.env.local` to turn integrations on. `npm run seed:reset
 
 ## Data notes
 
-healthcaredirect.co failed TLS checks during development, so the product catalogue in `seed/hcd-catalogue.json` was rebuilt from Internet Archive snapshots of the site. It has 26 products, no SKUs and no prices. HealthCare Direct's own photos (`seed/product-photos`, indexed in `index.json`) are attached to the 20 products they match; the rest show labelled placeholders until photos are uploaded. Photos showing expiry dates, lot panels or another maker's logo are stored but never used in designs. All photos are marked unreviewed, and the packaging artwork itself (including any certification marks printed on it) is shown exactly as supplied. Brand colours were taken from the website logo and the Figma design file and are marked unverified until checked against official guidelines.
+The source of truth is HealthCare Direct's official **Catalogue 2026** (PDF) and the **October 2026 price list**. `seed/hcd-catalogue.json` holds 35 products built from them, with item codes, specifications, sizes, packing and the certification claims printed in the catalogue (stored as unverified until a certificate is attached). Two products the price list no longer carries are marked likely discontinued and are not seeded.
+
+**Pricing is never published.** Prices, VAT and commercial terms were stripped before the data entered this repo. The product model has no editable price, CSV imports ignore any price column, agent prompts never receive a price, and QA blocks KES, Ksh, `/=` and words such as price, pricing or cheap in any headline, caption or text layer.
+
+Images come from two places: HealthCare Direct's own photos (`seed/product-photos`, indexed in `index.json`) and the product cut-outs and packaging shots extracted from the catalogue (`seed/catalogue-images`). Studio cut-outs rank first, then catalogue cut-outs, then packaging. Photos showing expiry dates, lot panels or another maker's logo are stored but never used in designs. All images are marked unreviewed, and packaging artwork (including any certification marks printed on it) is shown exactly as supplied. Brand colours are the catalogue's vector values: navy #2E3192, red #ED1C24, cyan #00ADEF and deep navy #2D307E. They will follow the Figma brand guideline once it is approved. Logo crops from the catalogue are in `seed/brand`; replace them with the vector logos.

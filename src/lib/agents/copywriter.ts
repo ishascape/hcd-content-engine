@@ -31,6 +31,11 @@ function sentence(s: string) {
   return t.charAt(0).toUpperCase() + t.slice(1).replace(/[.;]$/, "");
 }
 
+/** Lower-cases a leading word, leaving acronyms such as AQL or PPE alone. */
+function lowerFirst(b: string) {
+  return b.replace(/^([A-Z])(?=[a-z])/, (c) => c.toLowerCase());
+}
+
 /** Bullets drawn verbatim (or near-verbatim) from verified facts. */
 export function factBullets(p: ProductFacts, max = 3): string[] {
   const out = p.claims.map(sentence);
@@ -38,6 +43,8 @@ export function factBullets(p: ProductFacts, max = 3): string[] {
     for (const s of p.specifications) {
       if (out.length >= max) break;
       if (/variants|items|types/i.test(s.label)) continue;
+      // "Sterile: No" reads as a claim when cut short, so negative specs are never bullets.
+      if (/^(no|false|n\/a)$/i.test(s.value.trim())) continue;
       out.push(`${s.label}: ${s.value}`);
     }
   }
@@ -100,7 +107,7 @@ export function demoCopy(ctx: AgentContext, input: CopyInput, index: number): Co
     case "spotlight":
       headline = aud.short === "Kenyan hospitals" ? `${noun} for every ward and clinic` : `${noun} for ${aud.place}`;
       subhead = bullets.length
-        ? `${sentence(bullets.slice(0, 2).map((b) => b.toLowerCase()).join(" and "))}. Supplied from Nairobi by HealthCare Direct.`
+        ? `${sentence(bullets.slice(0, 2).map(lowerFirst).join(" and "))}. Supplied from Nairobi by HealthCare Direct.`
         : subhead;
       break;
     case "features":
@@ -116,7 +123,7 @@ export function demoCopy(ctx: AgentContext, input: CopyInput, index: number): Co
     case "supplier":
       eyebrow = `Since ${c.established}`;
       headline = `Your Nairobi supplier for ${p.category.toLowerCase()}`;
-      subhead = `HealthCare Direct imports and distributes medical disposables and PPE across East Africa.`;
+      subhead = `Direct importers and distributors of medical disposables, first aid kits, PPE and rubber bands.`;
       break;
     case "bulk":
       eyebrow = "Volume orders";

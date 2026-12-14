@@ -34,21 +34,18 @@ export function parseCategoryPage(html: string, url: string): CatalogueProduct[]
     out.push({
       id: `web-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`,
       name,
-      sku: null,
+      skus: [],
       brand,
       category,
       description: null,
       features: features.slice(0, 8),
       specifications: {},
       applications: [],
-      target_industries: [],
       certifications_claimed: features.filter((f) => /iso|en ?\d|astm|ce\b|cgsb|certif/i.test(f)),
       certifications_verified: [],
-      price_kes: null,
-      availability: null,
-      images: img ? [{ url: new URL(img, url).toString(), role: "product_photo", match: "nearest" }] : [],
-      product_url: url,
-      source: { url },
+      images: img ? [{ url: new URL(img, url).toString(), role: "product_photo" }] : [],
+      website_url: url,
+      in_catalogue: false,
       status: "needs_review",
       flags: [{ kind: "unverified", field: "*", note: "Parsed automatically from the live website. Check every field." }],
     });
@@ -132,9 +129,9 @@ export async function runWebsiteImport(store: Store, actor: string) {
   }
   let source: CatalogueFile | null = null;
   if (found.length === 0) {
-    log.push("The live site could not be read, so the archived catalogue (seed/hcd-catalogue.json) was re-applied instead.");
+    log.push("The live site could not be read, so the 2026 catalogue data (seed/hcd-catalogue.json) was re-applied instead.");
     source = await loadCatalogue();
-    found = source.products;
+    found = source.products.filter((p) => p.status !== "likely_discontinued");
   }
   const inputs = found.map(mapCatalogueProduct);
   const { created, updated } = await upsertProducts(store, inputs, log);
