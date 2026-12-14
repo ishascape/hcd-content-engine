@@ -279,7 +279,8 @@ function header(ctx: Ctx, color: string, align: "left" | "center" = "left"): { l
         fontWeight: 500,
         fontSize: B * 0.022,
         lineHeight: 1,
-        color: ctx.pal.muted,
+        // Same colour as the wordmark: the label can sit over a tinted photo panel.
+        color,
         align: "right",
         verticalAlign: "middle",
         maxLines: 1,
@@ -784,7 +785,8 @@ function promoBand(ctx: Ctx): Layer[] {
   const { W, H, B, m, o, pal, input } = ctx;
   const out: Layer[] = [];
   const hd = header(ctx, pal.ink);
-  out.push(...hd.layers);
+  // In landscape the right half is the accent band, where the small parent label would be unreadable.
+  out.push(...hd.layers.filter((l) => !(o === "landscape" && l.name === "Parent company")));
   const ft = footer(ctx, pal.muted);
   const ctaY = ft.top - ctaHeight(ctx) - B * 0.035;
   out.push({
@@ -803,7 +805,7 @@ function promoBand(ctx: Ctx): Layer[] {
   });
   const upper = { uppercase: true, letterSpacing: -1 };
   if (o === "landscape") {
-    out.push({ ...headline(ctx, m, hd.bottom + B * 0.06, W * 0.5, H * 0.46, "left", pal.ink, 0.95), ...upper });
+    out.push({ ...headline(ctx, m, hd.bottom + B * 0.06, W * 0.5 - m * 1.4, H * 0.46, "left", pal.ink, 0.95), ...upper });
     out.push(...productLayer(ctx, input.products[0], { x: W * 0.5, y: m, w: W * 0.5 - m, h: H - 2 * m }));
     out.push(cta(ctx, m, ft.top - ctaHeight(ctx) - B * 0.04, W * 0.45, "left", "#FFFFFF", input.brand.colors.ink));
     out.push(...ft.layers.map((l) => ({ ...l, width: W * 0.5 })));
@@ -818,8 +820,9 @@ function promoBand(ctx: Ctx): Layer[] {
   }
   if (input.copy.badge) {
     const d = B * 0.2;
-    const bx = W - m - d;
-    const by = o === "landscape" ? H - m - d - B * 0.05 : hd.bottom + B * 0.02;
+    // Landscape: bottom of the text column, so the badge never covers the product photo.
+    const bx = o === "landscape" ? W * 0.5 - m * 1.4 - d : W - m - d;
+    const by = o === "landscape" ? H - m - d - B * 0.02 : hd.bottom + B * 0.02;
     out.push(ellipse("Badge", bx, by, d, d, "#FFFFFF"));
     out.push(
       text("Badge text", "badge", {
